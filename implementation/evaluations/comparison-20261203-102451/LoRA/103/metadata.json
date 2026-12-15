@@ -1,0 +1,77 @@
+{
+  "prompt": "canyons, high elevation, moderate slopes, rugged, strong relief",
+  "mode": "LoRA",
+  "seed": 47,
+  "steps": 30,
+  "guidance": 7,
+  "resolution": 512,
+  "representation": "relative",
+  "base_model": "sd15",
+  "lora": {
+    "run": "20261202-145243",
+    "epoch": 20
+  },
+  "scheduler": "PNDMScheduler",
+  "created": "2026-12-03T02:28:13+00:00",
+  "height_encoding": "16-bit PNG, 0 = -500 m, 65535 = 9000 m",
+  "pixel_spacing_m": 30.0,
+  "height_scale": {
+    "base_m": 1760.5355224609375,
+    "range_m": 1304.7362060546875
+  },
+  "status": "ok",
+  "failures": [],
+  "measured_category": "canyons",
+  "category_match": true,
+  "attribute_match": 1.0,
+  "measurements": {
+    "elevation_min_m": 1760.51708984375,
+    "elevation_max_m": 3011.238037109375,
+    "elevation_quantiles_m": [
+      1934.324951171875,
+      2375.73046875,
+      2405.012451171875,
+      2464.011474609375,
+      2631.151123046875
+    ],
+    "slope_quantiles_deg": [
+      0.587185263633728,
+      1.6197385787963867,
+      5.0389933586120605,
+      23.473475456237793,
+      35.7469367980957
+    ],
+    "relief_m": 696.826171875,
+    "mean_slope_deg": 12.13549518585205,
+    "roughness_m": 8.462654113769531,
+    "gentle_fraction": 0.49884796142578125,
+    "steep_fraction": 0.2946968078613281,
+    "flat_high_fraction": 0.4877662658691406,
+    "floor_fraction": 0.10286712646484375,
+    "valley_depth_m": 126.87191928758784,
+    "valley_width": 0.3,
+    "valley_cross_depth_m": 0.0,
+    "ridge_height_m": 55.4734680742381,
+    "ridge_width": 0.2,
+    "ridge_cross_height_m": 0.0,
+    "unique_levels": 7815,
+    "max_step_m": 57.404296875,
+    "clipped_fraction": 0.0
+  },
+  "inference_s": 1.8303598999918904,
+  "processing_s": 0.03260700000100769,
+  "system": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.9",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5080",
+    "gpu_memory_gb": 15.9,
+    "packages": {
+      "torch": "2.7.1+cu128",
+      "diffusers": "0.36.0",
+      "peft": "0.17.1",
+      "transformers": "4.56.2",
+      "gradio": "6.2.0"
+    }
+  }
+}

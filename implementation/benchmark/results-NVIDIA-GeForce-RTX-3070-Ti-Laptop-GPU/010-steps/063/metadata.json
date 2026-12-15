@@ -1,0 +1,77 @@
+{
+  "prompt": "plains, low elevation, gentle slopes, rolling, subtle relief",
+  "mode": "LoRA",
+  "seed": 381522883,
+  "steps": 10,
+  "guidance": 7,
+  "resolution": 512,
+  "representation": "relative",
+  "base_model": "sd15",
+  "lora": {
+    "run": "20261202-145243",
+    "epoch": 20
+  },
+  "scheduler": "PNDMScheduler",
+  "created": "2026-12-09T06:49:58+00:00",
+  "height_encoding": "16-bit PNG, 0 = -500 m, 65535 = 9000 m",
+  "pixel_spacing_m": 30.0,
+  "height_scale": {
+    "base_m": 280.1837158203125,
+    "range_m": 103.57667541503906
+  },
+  "status": "ok",
+  "failures": [],
+  "measured_category": null,
+  "category_match": false,
+  "attribute_match": 1.0,
+  "measurements": {
+    "elevation_min_m": 282.78778076171875,
+    "elevation_max_m": 375.272705078125,
+    "elevation_quantiles_m": [
+      315.25897216796875,
+      326.71087646484375,
+      334.82867431640625,
+      339.177490234375,
+      348.02008056640625
+    ],
+    "slope_quantiles_deg": [
+      0.4990863800048828,
+      1.2760059833526611,
+      2.281759023666382,
+      4.066773414611816,
+      8.532238960266113
+    ],
+    "relief_m": 32.7611083984375,
+    "mean_slope_deg": 3.1263365745544434,
+    "roughness_m": 2.3123831748962402,
+    "gentle_fraction": 0.8214111328125,
+    "steep_fraction": 0.00171661376953125,
+    "flat_high_fraction": 0.4925727844238281,
+    "floor_fraction": 0.17351913452148438,
+    "valley_depth_m": 20.941261997154072,
+    "valley_width": 0.15,
+    "valley_cross_depth_m": 2.439692235502207,
+    "ridge_height_m": 20.58063256732487,
+    "ridge_width": 0.25,
+    "ridge_cross_height_m": 0.0,
+    "unique_levels": 623,
+    "max_step_m": 24.3533935546875,
+    "clipped_fraction": 0.0
+  },
+  "inference_s": 2.4143741999996564,
+  "processing_s": 0.0576191000000108,
+  "system": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.9",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+    "gpu_memory_gb": 8.0,
+    "packages": {
+      "torch": "2.7.1+cu128",
+      "diffusers": "0.36.0",
+      "peft": "0.17.1",
+      "transformers": "4.56.2",
+      "gradio": "6.2.0"
+    }
+  }
+}

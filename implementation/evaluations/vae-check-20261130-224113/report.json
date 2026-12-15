@@ -1,0 +1,481 @@
+{
+  "manifest_sha256": "6ac80c417d8fecd22d66ef29fd6b05d3d115ab7917ac44ae6fbb04d429ab1e58",
+  "summary": {
+    "absolute": {
+      "samples": 21,
+      "mean_mae_m": 124.4185551234654,
+      "mean_mae_relative_to_relief": 0.8650856081928525,
+      "category_kept": 11
+    },
+    "relative": {
+      "samples": 21,
+      "mean_mae_m": 4.404893801325843,
+      "mean_mae_relative_to_relief": 0.016458737619576,
+      "category_kept": 16
+    }
+  },
+  "samples": [
+    {
+      "representation": "absolute",
+      "sample": "Copernicus_DSM_COG_10_N24_00_E032_00_DEM_2_4",
+      "category": "canyons",
+      "relief_m": 241.29285430908203,
+      "mae_m": 84.79092407226562,
+      "rmse_m": 86.16283416748047,
+      "mae_relative_to_relief": 0.35140255093574524,
+      "category_kept": true,
+      "slope_error_deg": 2.5585155487060547
+    },
+    {
+      "representation": "absolute",
+      "sample": "Copernicus_DSM_COG_10_N25_00_E032_00_DEM_12_3",
+      "category": "canyons",
+      "relief_m": 248.4499954223633,
+      "mae_m": 181.1627197265625,
+      "rmse_m": 181.7449493408203,
+      "mae_relative_to_relief": 0.7291717529296875,
+      "category_kept": false,
+      "slope_error_deg": 1.8502082824707031
+    },
+    {
+      "representation": "absolute",
+      "sample": "Copernicus_DSM_COG_10_N25_00_E032_00_DEM_2_5",
+      "category": "canyons",
+      "relief_m": 289.0489364624023,
+      "mae_m": 69.79588317871094,
+      "rmse_m": 71.63131713867188,
+      "mae_relative_to_relief": 0.24146734178066254,
+      "category_kept": false,
+      "slope_error_deg": 2.8894615173339844
+    },
+    {
+      "representation": "absolute",
+      "sample": "Copernicus_DSM_COG_10_N23_00_E035_00_DEM_2_3",
+      "category": "hills",
+      "relief_m": 543.6419982910155,
+      "mae_m": 76.3429946899414,
+      "rmse_m": 78.33246612548828,
+      "mae_relative_to_relief": 0.1404288113117218,
+      "category_kept": true,
+      "slope_error_deg": 1.516439437866211
+    },
+    {
+      "representation": "absolute",
+      "sample": "Copernicus_DSM_COG_10_N24_00_E033_00_DEM_0_10",
+      "category": "hills",
+      "relief_m": 138.88289794921866,
+      "mae_m": 144.44430541992188,
+      "rmse_m": 145.2745819091797,
+      "mae_relative_to_relief": 1.040043830871582,
+      "category_kept": true,
+      "slope_error_deg": 2.562870502471924
+    },
+    {
+      "representation": "absolute",
+      "sample": "Copernicus_DSM_COG_10_N24_00_E033_00_DEM_7_10",
+      "category": "hills",
+      "relief_m": 102.87759246826164,
+      "mae_m": 133.61802673339844,
+      "rmse_m": 134.61001586914062,
+      "mae_relative_to_relief": 1.2988059520721436,
+      "category_kept": false,
+      "slope_error_deg": 2.68727970123291
+    },
+    {
+      "representation": "absolute",
+      "sample": "Copernicus_DSM_COG_10_N24_00_E034_00_DEM_1_8",
+      "category": "mountains",
+      "relief_m": 603.2932434082029,
+      "mae_m": 101.8127212524414,
+      "rmse_m": 103.40055847167969,
+      "mae_relative_to_relief": 0.16876159608364105,
+      "category_kept": false,
+      "slope_error_deg": 1.6868104934692383
+    },
+    {
+      "representation": "absolute",
+      "sample": "Copernicus_DSM_COG_10_N24_00_E035_00_DEM_12_0",
+      "category": "mountains",
+      "relief_m": 776.3329376220693,
+      "mae_m": 85.53588104248047,
+      "rmse_m": 88.06086730957031,
+      "mae_relative_to_relief": 0.11017937958240509,
+      "category_kept": true,
+      "slope_error_deg": 1.178750991821289
+    },
+    {
+      "representation": "absolute",
+      "sample": "Copernicus_DSM_COG_10_N25_00_E034_00_DEM_3_2",
+      "category": "mountains",
+      "relief_m": 690.3477355957029,
+      "mae_m": 87.32296752929688,
+      "rmse_m": 89.04019927978516,
+      "mae_relative_to_relief": 0.12649127840995789,
+      "category_kept": true,
+      "slope_error_deg": 1.5982913970947266
+    },
+    {
+      "representation": "absolute",
+      "sample": "Copernicus_DSM_COG_10_N22_00_E030_00_DEM_11_8",
+      "category": "plains",
+      "relief_m": 67.14786605834959,
+      "mae_m": 195.760009765625,
+      "rmse_m": 196.0683135986328,
+      "mae_relative_to_relief": 2.9153571128845215,
+      "category_kept": false,
+      "slope_error_deg": 2.148464798927307
+    },
+    {
+      "representation": "absolute",
+      "sample": "Copernicus_DSM_COG_10_N22_00_E030_00_DEM_2_8",
+      "category": "plains",
+      "relief_m": 67.00782165527343,
+      "mae_m": 191.7777099609375,
+      "rmse_m": 192.03506469726562,
+      "mae_relative_to_relief": 2.8620197772979736,
+      "category_kept": false,
+      "slope_error_deg": 2.013775110244751
+    },
+    {
+      "representation": "absolute",
+      "sample": "Copernicus_DSM_COG_10_N22_00_E030_00_DEM_5_4",
+      "category": "plains",
+      "relief_m": 65.40740280151365,
+      "mae_m": 198.95626831054688,
+      "rmse_m": 199.2213134765625,
+      "mae_relative_to_relief": 3.0418004989624023,
+      "category_kept": false,
+      "slope_error_deg": 2.0808780193328857
+    },
+    {
+      "representation": "absolute",
+      "sample": "Copernicus_DSM_COG_10_N24_00_E034_00_DEM_5_7",
+      "category": "plateaus",
+      "relief_m": 129.76663360595694,
+      "mae_m": 113.8469467163086,
+      "rmse_m": 114.90728759765625,
+      "mae_relative_to_relief": 0.8773206472396851,
+      "category_kept": false,
+      "slope_error_deg": 2.770693778991699
+    },
+    {
+      "representation": "absolute",
+      "sample": "Copernicus_DSM_COG_10_N25_00_E031_00_DEM_1_11",
+      "category": "plateaus",
+      "relief_m": 166.85434341430667,
+      "mae_m": 179.09393310546875,
+      "rmse_m": 179.4998321533203,
+      "mae_relative_to_relief": 1.073354959487915,
+      "category_kept": true,
+      "slope_error_deg": 1.8474993705749512
+    },
+    {
+      "representation": "absolute",
+      "sample": "Copernicus_DSM_COG_10_N26_00_E031_00_DEM_12_10",
+      "category": "plateaus",
+      "relief_m": 133.8303153991699,
+      "mae_m": 122.8538589477539,
+      "rmse_m": 123.73030090332031,
+      "mae_relative_to_relief": 0.9179822206497192,
+      "category_kept": false,
+      "slope_error_deg": 2.0820255279541016
+    },
+    {
+      "representation": "absolute",
+      "sample": "Copernicus_DSM_COG_10_N24_00_E034_00_DEM_10_10",
+      "category": "ridges",
+      "relief_m": 584.8060485839843,
+      "mae_m": 113.3927001953125,
+      "rmse_m": 115.05004119873047,
+      "mae_relative_to_relief": 0.19389796257019043,
+      "category_kept": true,
+      "slope_error_deg": 1.3639545440673828
+    },
+    {
+      "representation": "absolute",
+      "sample": "Copernicus_DSM_COG_10_N24_00_E034_00_DEM_1_4",
+      "category": "ridges",
+      "relief_m": 227.37343139648442,
+      "mae_m": 130.07550048828125,
+      "rmse_m": 131.22247314453125,
+      "mae_relative_to_relief": 0.5720787048339844,
+      "category_kept": false,
+      "slope_error_deg": 2.7980685234069824
+    },
+    {
+      "representation": "absolute",
+      "sample": "Copernicus_DSM_COG_10_N24_00_E034_00_DEM_3_7",
+      "category": "ridges",
+      "relief_m": 537.4959213256834,
+      "mae_m": 81.50700378417969,
+      "rmse_m": 83.46424102783203,
+      "mae_relative_to_relief": 0.1516420841217041,
+      "category_kept": true,
+      "slope_error_deg": 2.087430953979492
+    },
+    {
+      "representation": "absolute",
+      "sample": "Copernicus_DSM_COG_10_N23_00_E034_00_DEM_10_10",
+      "category": "valleys",
+      "relief_m": 375.53251342773444,
+      "mae_m": 102.10311889648438,
+      "rmse_m": 103.46356201171875,
+      "mae_relative_to_relief": 0.2718889117240906,
+      "category_kept": true,
+      "slope_error_deg": 2.2712230682373047
+    },
+    {
+      "representation": "absolute",
+      "sample": "Copernicus_DSM_COG_10_N23_00_E034_00_DEM_6_10",
+      "category": "valleys",
+      "relief_m": 217.94942321777307,
+      "mae_m": 126.21240997314453,
+      "rmse_m": 127.06809997558594,
+      "mae_relative_to_relief": 0.5790903568267822,
+      "category_kept": true,
+      "slope_error_deg": 2.290553569793701
+    },
+    {
+      "representation": "absolute",
+      "sample": "Copernicus_DSM_COG_10_N25_00_E030_00_DEM_1_1",
+      "category": "valleys",
+      "relief_m": 183.44233245849608,
+      "mae_m": 92.38377380371094,
+      "rmse_m": 93.32926177978516,
+      "mae_relative_to_relief": 0.5036120414733887,
+      "category_kept": true,
+      "slope_error_deg": 2.035952568054199
+    },
+    {
+      "representation": "relative",
+      "sample": "Copernicus_DSM_COG_10_N24_00_E032_00_DEM_2_4",
+      "category": "canyons",
+      "relief_m": 241.29285430908203,
+      "mae_m": 3.7868618965148926,
+      "rmse_m": 4.810502529144287,
+      "mae_relative_to_relief": 0.01569405011832714,
+      "category_kept": false,
+      "slope_error_deg": -0.4017486572265625
+    },
+    {
+      "representation": "relative",
+      "sample": "Copernicus_DSM_COG_10_N25_00_E032_00_DEM_12_3",
+      "category": "canyons",
+      "relief_m": 248.4499954223633,
+      "mae_m": 3.5635101795196533,
+      "rmse_m": 4.692490100860596,
+      "mae_relative_to_relief": 0.014342967420816422,
+      "category_kept": false,
+      "slope_error_deg": -0.5025653839111328
+    },
+    {
+      "representation": "relative",
+      "sample": "Copernicus_DSM_COG_10_N25_00_E032_00_DEM_2_5",
+      "category": "canyons",
+      "relief_m": 289.0489364624023,
+      "mae_m": 4.202701568603516,
+      "rmse_m": 5.3605756759643555,
+      "mae_relative_to_relief": 0.014539756812155247,
+      "category_kept": true,
+      "slope_error_deg": -0.46965503692626953
+    },
+    {
+      "representation": "relative",
+      "sample": "Copernicus_DSM_COG_10_N23_00_E035_00_DEM_2_3",
+      "category": "hills",
+      "relief_m": 543.6419982910155,
+      "mae_m": 7.862729549407959,
+      "rmse_m": 9.81332015991211,
+      "mae_relative_to_relief": 0.01446306612342596,
+      "category_kept": true,
+      "slope_error_deg": -0.4884071350097656
+    },
+    {
+      "representation": "relative",
+      "sample": "Copernicus_DSM_COG_10_N24_00_E033_00_DEM_0_10",
+      "category": "hills",
+      "relief_m": 138.88289794921866,
+      "mae_m": 3.2605862617492676,
+      "rmse_m": 4.551397323608398,
+      "mae_relative_to_relief": 0.023477232083678246,
+      "category_kept": true,
+      "slope_error_deg": -0.5109105110168457
+    },
+    {
+      "representation": "relative",
+      "sample": "Copernicus_DSM_COG_10_N24_00_E033_00_DEM_7_10",
+      "category": "hills",
+      "relief_m": 102.87759246826164,
+      "mae_m": 2.9209368228912354,
+      "rmse_m": 3.9902188777923584,
+      "mae_relative_to_relief": 0.028392352163791656,
+      "category_kept": false,
+      "slope_error_deg": -0.48166561126708984
+    },
+    {
+      "representation": "relative",
+      "sample": "Copernicus_DSM_COG_10_N24_00_E034_00_DEM_1_8",
+      "category": "mountains",
+      "relief_m": 603.2932434082029,
+      "mae_m": 7.492336273193359,
+      "rmse_m": 9.51036548614502,
+      "mae_relative_to_relief": 0.012419062666594982,
+      "category_kept": false,
+      "slope_error_deg": -0.2624702453613281
+    },
+    {
+      "representation": "relative",
+      "sample": "Copernicus_DSM_COG_10_N24_00_E035_00_DEM_12_0",
+      "category": "mountains",
+      "relief_m": 776.3329376220693,
+      "mae_m": 8.634576797485352,
+      "rmse_m": 10.802680969238281,
+      "mae_relative_to_relief": 0.011122260242700577,
+      "category_kept": true,
+      "slope_error_deg": -0.31653785705566406
+    },
+    {
+      "representation": "relative",
+      "sample": "Copernicus_DSM_COG_10_N25_00_E034_00_DEM_3_2",
+      "category": "mountains",
+      "relief_m": 690.3477355957029,
+      "mae_m": 8.869243621826172,
+      "rmse_m": 10.627481460571289,
+      "mae_relative_to_relief": 0.012847501784563065,
+      "category_kept": false,
+      "slope_error_deg": -0.12063980102539062
+    },
+    {
+      "representation": "relative",
+      "sample": "Copernicus_DSM_COG_10_N22_00_E030_00_DEM_11_8",
+      "category": "plains",
+      "relief_m": 67.14786605834959,
+      "mae_m": 1.062072992324829,
+      "rmse_m": 1.4378142356872559,
+      "mae_relative_to_relief": 0.015816928818821907,
+      "category_kept": true,
+      "slope_error_deg": -0.1131587028503418
+    },
+    {
+      "representation": "relative",
+      "sample": "Copernicus_DSM_COG_10_N22_00_E030_00_DEM_2_8",
+      "category": "plains",
+      "relief_m": 67.00782165527343,
+      "mae_m": 1.150338888168335,
+      "rmse_m": 1.6520603895187378,
+      "mae_relative_to_relief": 0.017167232930660248,
+      "category_kept": true,
+      "slope_error_deg": -0.08179068565368652
+    },
+    {
+      "representation": "relative",
+      "sample": "Copernicus_DSM_COG_10_N22_00_E030_00_DEM_5_4",
+      "category": "plains",
+      "relief_m": 65.40740280151365,
+      "mae_m": 0.9240614175796509,
+      "rmse_m": 1.386538028717041,
+      "mae_relative_to_relief": 0.014127780683338642,
+      "category_kept": true,
+      "slope_error_deg": -0.14622139930725098
+    },
+    {
+      "representation": "relative",
+      "sample": "Copernicus_DSM_COG_10_N24_00_E034_00_DEM_5_7",
+      "category": "plateaus",
+      "relief_m": 129.76663360595694,
+      "mae_m": 3.0612363815307617,
+      "rmse_m": 4.370943546295166,
+      "mae_relative_to_relief": 0.023590320721268654,
+      "category_kept": true,
+      "slope_error_deg": -0.45189380645751953
+    },
+    {
+      "representation": "relative",
+      "sample": "Copernicus_DSM_COG_10_N25_00_E031_00_DEM_1_11",
+      "category": "plateaus",
+      "relief_m": 166.85434341430667,
+      "mae_m": 2.366326093673706,
+      "rmse_m": 3.1977100372314453,
+      "mae_relative_to_relief": 0.014181987382471561,
+      "category_kept": true,
+      "slope_error_deg": -0.2728691101074219
+    },
+    {
+      "representation": "relative",
+      "sample": "Copernicus_DSM_COG_10_N26_00_E031_00_DEM_12_10",
+      "category": "plateaus",
+      "relief_m": 133.8303153991699,
+      "mae_m": 3.246577739715576,
+      "rmse_m": 4.35927152633667,
+      "mae_relative_to_relief": 0.02425890974700451,
+      "category_kept": true,
+      "slope_error_deg": -0.5341882705688477
+    },
+    {
+      "representation": "relative",
+      "sample": "Copernicus_DSM_COG_10_N24_00_E034_00_DEM_10_10",
+      "category": "ridges",
+      "relief_m": 584.8060485839843,
+      "mae_m": 7.942924976348877,
+      "rmse_m": 9.977631568908691,
+      "mae_relative_to_relief": 0.013582153245806694,
+      "category_kept": true,
+      "slope_error_deg": -0.3381004333496094
+    },
+    {
+      "representation": "relative",
+      "sample": "Copernicus_DSM_COG_10_N24_00_E034_00_DEM_1_4",
+      "category": "ridges",
+      "relief_m": 227.37343139648442,
+      "mae_m": 4.934067726135254,
+      "rmse_m": 5.906561851501465,
+      "mae_relative_to_relief": 0.021700283512473106,
+      "category_kept": true,
+      "slope_error_deg": -0.18161725997924805
+    },
+    {
+      "representation": "relative",
+      "sample": "Copernicus_DSM_COG_10_N24_00_E034_00_DEM_3_7",
+      "category": "ridges",
+      "relief_m": 537.4959213256834,
+      "mae_m": 6.065923690795898,
+      "rmse_m": 8.101542472839355,
+      "mae_relative_to_relief": 0.011285525746643543,
+      "category_kept": true,
+      "slope_error_deg": -0.32763099670410156
+    },
+    {
+      "representation": "relative",
+      "sample": "Copernicus_DSM_COG_10_N23_00_E034_00_DEM_10_10",
+      "category": "valleys",
+      "relief_m": 375.53251342773444,
+      "mae_m": 5.443775177001953,
+      "rmse_m": 6.990904331207275,
+      "mae_relative_to_relief": 0.014496149495244026,
+      "category_kept": true,
+      "slope_error_deg": -0.4682579040527344
+    },
+    {
+      "representation": "relative",
+      "sample": "Copernicus_DSM_COG_10_N23_00_E034_00_DEM_6_10",
+      "category": "valleys",
+      "relief_m": 217.94942321777307,
+      "mae_m": 3.487241744995117,
+      "rmse_m": 4.963309288024902,
+      "mae_relative_to_relief": 0.016000233590602875,
+      "category_kept": true,
+      "slope_error_deg": -0.4224357604980469
+    },
+    {
+      "representation": "relative",
+      "sample": "Copernicus_DSM_COG_10_N25_00_E030_00_DEM_1_1",
+      "category": "valleys",
+      "relief_m": 183.44233245849608,
+      "mae_m": 2.2247400283813477,
+      "rmse_m": 3.207313299179077,
+      "mae_relative_to_relief": 0.01212773472070694,
+      "category_kept": true,
+      "slope_error_deg": -0.16129684448242188
+    }
+  ]
+}

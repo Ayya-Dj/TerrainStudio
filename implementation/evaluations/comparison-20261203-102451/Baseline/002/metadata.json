@@ -1,0 +1,76 @@
+{
+  "prompt": "mountains, high elevation, moderate slopes, rugged, strong relief",
+  "mode": "Baseline",
+  "seed": 73,
+  "steps": 30,
+  "guidance": 7,
+  "resolution": 512,
+  "representation": "relative",
+  "base_model": "sd15",
+  "lora": null,
+  "scheduler": "PNDMScheduler",
+  "created": "2026-12-03T02:24:56+00:00",
+  "height_encoding": "16-bit PNG, 0 = -500 m, 65535 = 9000 m",
+  "pixel_spacing_m": 30.0,
+  "height_scale": {
+    "base_m": 1816.0117797851562,
+    "range_m": 1357.2652587890625
+  },
+  "status": "invalid",
+  "failures": [
+    "abrupt height jump between neighbouring pixels"
+  ],
+  "measured_category": "mountains",
+  "category_match": true,
+  "attribute_match": 0.75,
+  "measurements": {
+    "elevation_min_m": 1816.037109375,
+    "elevation_max_m": 3173.30419921875,
+    "elevation_quantiles_m": [
+      1919.5390625,
+      2086.53369140625,
+      2407.54931640625,
+      2701.31201171875,
+      2950.354736328125
+    ],
+    "slope_quantiles_deg": [
+      23.52535800933838,
+      56.51729869842529,
+      72.37024307250977,
+      80.13101196289062,
+      84.98612976074219
+    ],
+    "relief_m": 1030.815673828125,
+    "mean_slope_deg": 65.63294982910156,
+    "roughness_m": 170.8499755859375,
+    "gentle_fraction": 0.002552032470703125,
+    "steep_fraction": 0.9627799987792969,
+    "flat_high_fraction": 0.00035858154296875,
+    "floor_fraction": 0.32862091064453125,
+    "valley_depth_m": 276.0286788010053,
+    "valley_width": 0.15,
+    "valley_cross_depth_m": 64.66196851457835,
+    "ridge_height_m": 276.0286788010053,
+    "ridge_width": 0.35,
+    "ridge_cross_height_m": 21.95520235664935,
+    "unique_levels": 9155,
+    "max_step_m": 1032.844970703125,
+    "clipped_fraction": 0.0
+  },
+  "inference_s": 1.7785052999970503,
+  "processing_s": 0.038261499983491376,
+  "system": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.9",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5080",
+    "gpu_memory_gb": 15.9,
+    "packages": {
+      "torch": "2.7.1+cu128",
+      "diffusers": "0.36.0",
+      "peft": "0.17.1",
+      "transformers": "4.56.2",
+      "gradio": "6.2.0"
+    }
+  }
+}

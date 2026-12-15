@@ -1,0 +1,266 @@
+{
+  "settings": {
+    "base_model": "sd15",
+    "lora": {
+      "run": "20261201-031558",
+      "epoch": 15
+    },
+    "rank": 32,
+    "epochs": 30,
+    "batch_size": 4,
+    "learning_rate": 0.0003,
+    "augment": true,
+    "training_seed": 1080915,
+    "steps": 30,
+    "guidance": 7,
+    "evaluation_prompts": 24,
+    "evaluation_seeds": [
+      31,
+      47,
+      73
+    ]
+  },
+  "manifest_sha256": "6ac80c417d8fecd22d66ef29fd6b05d3d115ab7917ac44ae6fbb04d429ab1e58",
+  "trainable_parameters": 6377472,
+  "system": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.9",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5080",
+    "gpu_memory_gb": 15.9,
+    "packages": {
+      "torch": "2.7.1+cu128",
+      "diffusers": "0.36.0",
+      "peft": "0.17.1",
+      "transformers": "4.56.2",
+      "gradio": "6.2.0"
+    }
+  },
+  "validation_loss_before_training": 0.11888257071375846,
+  "epochs": [
+    {
+      "epoch": 1,
+      "training_loss": 0.11867179233347996,
+      "validation_loss": 0.1147203204035759,
+      "epoch_seconds": 136.2926570999989,
+      "heightmaps_per_second": 11.739443885271593,
+      "peak_vram_gb": 7.27494478225708
+    },
+    {
+      "epoch": 2,
+      "training_loss": 0.12379020277643576,
+      "validation_loss": 0.11430808305740356,
+      "epoch_seconds": 135.69695069998852,
+      "heightmaps_per_second": 11.790979765915516,
+      "peak_vram_gb": 7.27494478225708
+    },
+    {
+      "epoch": 3,
+      "training_loss": 0.1274740811344236,
+      "validation_loss": 0.11399946682155132,
+      "epoch_seconds": 135.7574750000058,
+      "heightmaps_per_second": 11.785723032930095,
+      "peak_vram_gb": 7.27494478225708
+    },
+    {
+      "epoch": 4,
+      "training_loss": 0.11591036795522086,
+      "validation_loss": 0.11388671927154065,
+      "epoch_seconds": 135.6947894999903,
+      "heightmaps_per_second": 11.791167559901881,
+      "peak_vram_gb": 7.27494478225708
+    },
+    {
+      "epoch": 5,
+      "training_loss": 0.11846276155905798,
+      "validation_loss": 0.11380938738584519,
+      "epoch_seconds": 135.67913870001212,
+      "heightmaps_per_second": 11.79252768944543,
+      "peak_vram_gb": 7.27494478225708
+    },
+    {
+      "epoch": 6,
+      "training_loss": 0.12170353681547567,
+      "validation_loss": 0.11365678861737251,
+      "epoch_seconds": 135.78052510000998,
+      "heightmaps_per_second": 11.783722288756138,
+      "peak_vram_gb": 7.27494478225708
+    },
+    {
+      "epoch": 7,
+      "training_loss": 0.11775923672947101,
+      "validation_loss": 0.11349540814757347,
+      "epoch_seconds": 135.75137529999483,
+      "heightmaps_per_second": 11.786252599387558,
+      "peak_vram_gb": 7.27494478225708
+    },
+    {
+      "epoch": 8,
+      "training_loss": 0.12442198331002147,
+      "validation_loss": 0.11349676191806793,
+      "epoch_seconds": 135.76078729999426,
+      "heightmaps_per_second": 11.785435484139002,
+      "peak_vram_gb": 7.27494478225708
+    },
+    {
+      "epoch": 9,
+      "training_loss": 0.12059027819079347,
+      "validation_loss": 0.11339186564087868,
+      "epoch_seconds": 135.86243719999038,
+      "heightmaps_per_second": 11.77661782737483,
+      "peak_vram_gb": 7.27494478225708
+    },
+    {
+      "epoch": 10,
+      "training_loss": 0.12315657773055136,
+      "validation_loss": 0.11343382820487022,
+      "epoch_seconds": 135.77379330000258,
+      "heightmaps_per_second": 11.784306537452906,
+      "peak_vram_gb": 7.27494478225708
+    },
+    {
+      "epoch": 11,
+      "training_loss": 0.11593442761572077,
+      "validation_loss": 0.11334369063377381,
+      "epoch_seconds": 135.76282239999273,
+      "heightmaps_per_second": 11.785258819133725,
+      "peak_vram_gb": 7.27494478225708
+    },
+    {
+      "epoch": 12,
+      "training_loss": 0.11803268590010703,
+      "validation_loss": 0.11338007897138595,
+      "epoch_seconds": 135.7647300999961,
+      "heightmaps_per_second": 11.785093218404638,
+      "peak_vram_gb": 7.27494478225708
+    },
+    {
+      "epoch": 13,
+      "training_loss": 0.12056741746142506,
+      "validation_loss": 0.1133582404255867,
+      "epoch_seconds": 135.70902679998835,
+      "heightmaps_per_second": 11.789930542779025,
+      "peak_vram_gb": 7.27494478225708
+    },
+    {
+      "epoch": 14,
+      "training_loss": 0.1188109398202505,
+      "validation_loss": 0.11322505973279476,
+      "epoch_seconds": 135.6815445000102,
+      "heightmaps_per_second": 11.792318593483284,
+      "peak_vram_gb": 7.27494478225708
+    },
+    {
+      "epoch": 15,
+      "training_loss": 0.11955860377172939,
+      "validation_loss": 0.11325946539640426,
+      "epoch_seconds": 135.7493504999875,
+      "heightmaps_per_second": 11.786428399892399,
+      "peak_vram_gb": 7.27494478225708
+    },
+    {
+      "epoch": 16,
+      "training_loss": 0.12302835330017842,
+      "validation_loss": 0.11316815853118896,
+      "epoch_seconds": 135.70071570000437,
+      "heightmaps_per_second": 11.790652626601796,
+      "peak_vram_gb": 7.27494478225708
+    },
+    {
+      "epoch": 17,
+      "training_loss": 0.11782575251767412,
+      "validation_loss": 0.11313553139567376,
+      "epoch_seconds": 135.73044289999234,
+      "heightmaps_per_second": 11.788070279700607,
+      "peak_vram_gb": 7.27494478225708
+    },
+    {
+      "epoch": 18,
+      "training_loss": 0.12148533697240055,
+      "validation_loss": 0.11316319674253464,
+      "epoch_seconds": 135.80198020000535,
+      "heightmaps_per_second": 11.781860600585977,
+      "peak_vram_gb": 7.27494478225708
+    },
+    {
+      "epoch": 19,
+      "training_loss": 0.11501246737316251,
+      "validation_loss": 0.11312533006072044,
+      "epoch_seconds": 135.80767539999215,
+      "heightmaps_per_second": 11.781366519142205,
+      "peak_vram_gb": 7.27494478225708
+    },
+    {
+      "epoch": 20,
+      "training_loss": 0.11571300492505543,
+      "validation_loss": 0.11308199405670166,
+      "epoch_seconds": 135.71338860000833,
+      "heightmaps_per_second": 11.789551616869007,
+      "peak_vram_gb": 7.27494478225708
+    },
+    {
+      "epoch": 21,
+      "training_loss": 0.11679518331191502,
+      "validation_loss": 0.11306551449000836,
+      "epoch_seconds": 135.79955229999905,
+      "heightmaps_per_second": 11.782071243249682,
+      "peak_vram_gb": 7.27494478225708
+    },
+    {
+      "epoch": 22,
+      "training_loss": 0.12173887247336097,
+      "validation_loss": 0.11306730709969998,
+      "epoch_seconds": 135.77158130001044,
+      "heightmaps_per_second": 11.784498528189985,
+      "peak_vram_gb": 7.27494478225708
+    },
+    {
+      "epoch": 23,
+      "training_loss": 0.12310366229387,
+      "validation_loss": 0.11305903293192386,
+      "epoch_seconds": 135.70234969999,
+      "heightmaps_per_second": 11.790510654659046,
+      "peak_vram_gb": 7.27494478225708
+    },
+    {
+      "epoch": 24,
+      "training_loss": 0.10894835097249597,
+      "validation_loss": 0.11302927479147912,
+      "epoch_seconds": 135.79003479999665,
+      "heightmaps_per_second": 11.782897046580914,
+      "peak_vram_gb": 7.27494478225708
+    },
+    {
+      "epoch": 25,
+      "training_loss": 0.1226674162724521,
+      "validation_loss": 0.11296789452433587,
+      "epoch_seconds": 135.75378550001187,
+      "heightmaps_per_second": 11.786043343887895,
+      "peak_vram_gb": 7.27494478225708
+    },
+    {
+      "epoch": 26,
+      "training_loss": 0.11980065215961076,
+      "validation_loss": 0.1129787439852953,
+      "epoch_seconds": 135.76409499999136,
+      "heightmaps_per_second": 11.78514834868602,
+      "peak_vram_gb": 7.27494478225708
+    },
+    {
+      "epoch": 27,
+      "training_loss": 0.12452341897878796,
+      "validation_loss": 0.11298128619790077,
+      "epoch_seconds": 135.77041859999008,
+      "heightmaps_per_second": 11.78459944735058,
+      "peak_vram_gb": 7.27494478225708
+    },
+    {
+      "epoch": 28,
+      "training_loss": 0.11380825091386214,
+      "validation_loss": 0.11299224168062211,
+      "epoch_seconds": 135.74719999999797,
+      "heightmaps_per_second": 11.786615119870051,
+      "peak_vram_gb": 7.27494478225708
+    }
+  ]
+}

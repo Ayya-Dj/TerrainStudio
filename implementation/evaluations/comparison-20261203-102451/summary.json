@@ -1,0 +1,42 @@
+{
+  "Baseline": {
+    "attempts": 72,
+    "valid": 0.8888888888888888,
+    "category_match": 0.3055555555555556,
+    "attribute_match": 0.6041666666666666,
+    "elevation_quantiles_m_error": 1290.515516005622,
+    "slope_quantiles_deg_error": 30.03256064524409,
+    "roughness_error_m": 51.20810264038543,
+    "inference_s": 1.8889959833326833,
+    "processing_s": 0.04125564166679396,
+    "category_match_by_type": {
+      "mountains": 0.7777777777777778,
+      "valleys": 0.08333333333333333,
+      "hills": 0.9166666666666666,
+      "canyons": 0.0,
+      "plateaus": 0.0,
+      "ridges": 0.0,
+      "plains": 0.3333333333333333
+    }
+  },
+  "LoRA": {
+    "attempts": 72,
+    "valid": 1.0,
+    "category_match": 0.6666666666666666,
+    "attribute_match": 0.8611111111111112,
+    "elevation_quantiles_m_error": 1257.661972134908,
+    "slope_quantiles_deg_error": 3.712910274330838,
+    "roughness_error_m": 1.9218678708291717,
+    "inference_s": 1.9055998736099962,
+    "processing_s": 0.03646517222376941,
+    "category_match_by_type": {
+      "mountains": 1.0,
+      "valleys": 0.3333333333333333,
+      "hills": 0.75,
+      "canyons": 0.9166666666666666,
+      "plateaus": 0.6666666666666666,
+      "ridges": 0.0,
+      "plains": 1.0
+    }
+  }
+}

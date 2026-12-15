@@ -1,0 +1,78 @@
+{
+  "prompt": "plains, smooth",
+  "mode": "LoRA",
+  "seed": 2389333826,
+  "steps": 30,
+  "guidance": 7.0,
+  "resolution": 512,
+  "representation": "relative",
+  "base_model": "sd15",
+  "lora": {
+    "run": "20261202-145243",
+    "epoch": 20
+  },
+  "scheduler": "PNDMScheduler",
+  "created": "2026-12-04T21:39:34+00:00",
+  "height_encoding": "16-bit PNG, 0 = -500 m, 65535 = 9000 m",
+  "pixel_spacing_m": 30.0,
+  "height_scale": {
+    "base_m": 471.6909484863281,
+    "range_m": 73.4959716796875
+  },
+  "status": "ok",
+  "failures": [],
+  "measured_category": "plains",
+  "category_match": true,
+  "attribute_match": 1.0,
+  "measurements": {
+    "elevation_min_m": 475.4405517578125,
+    "elevation_max_m": 545.1666259765625,
+    "elevation_quantiles_m": [
+      494.57537841796875,
+      500.95361328125,
+      505.5924072265625,
+      509.94122314453125,
+      515.8845825195312
+    ],
+    "slope_quantiles_deg": [
+      0.2768481373786926,
+      0.5873088240623474,
+      0.9787185788154602,
+      1.4248805046081543,
+      2.685842514038086
+    ],
+    "relief_m": 21.3092041015625,
+    "mean_slope_deg": 1.2256039381027222,
+    "roughness_m": 1.0373722314834595,
+    "gentle_fraction": 0.9812393188476562,
+    "steep_fraction": 0.000286102294921875,
+    "flat_high_fraction": 0.5087890625,
+    "floor_fraction": 0.20886611938476562,
+    "valley_depth_m": 1.6638666246903426,
+    "valley_width": 0.1,
+    "valley_cross_depth_m": 0.0,
+    "ridge_height_m": 1.4034931314740788,
+    "ridge_width": 0.05,
+    "ridge_cross_height_m": 0.0,
+    "unique_levels": 445,
+    "max_step_m": 20.7293701171875,
+    "clipped_fraction": 0.0
+  },
+  "inference_s": 3.0963312999811023,
+  "processing_s": 0.14990630000829697,
+  "system": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.9",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5080",
+    "gpu_memory_gb": 15.9,
+    "packages": {
+      "torch": "2.7.1+cu128",
+      "diffusers": "0.36.0",
+      "peft": "0.17.1",
+      "transformers": "4.56.2",
+      "gradio": "6.2.0"
+    }
+  },
+  "preview_render_ms": 432.69999998807907
+}

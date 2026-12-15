@@ -1,0 +1,79 @@
+{
+  "prompt": "mountains, low elevation, moderate slopes, rugged, strong relief",
+  "mode": "LoRA",
+  "seed": 1499078466,
+  "steps": 10,
+  "guidance": 7,
+  "resolution": 512,
+  "representation": "relative",
+  "base_model": "sd15",
+  "lora": {
+    "run": "20261202-145243",
+    "epoch": 20
+  },
+  "scheduler": "PNDMScheduler",
+  "created": "2026-12-09T02:07:21+00:00",
+  "height_encoding": "16-bit PNG, 0 = -500 m, 65535 = 9000 m",
+  "pixel_spacing_m": 30.0,
+  "height_scale": {
+    "base_m": 43.290767669677734,
+    "range_m": 1312.3969421386719
+  },
+  "status": "invalid",
+  "failures": [
+    "abrupt height jump between neighbouring pixels"
+  ],
+  "measured_category": "mountains",
+  "category_match": true,
+  "attribute_match": 0.5,
+  "measurements": {
+    "elevation_min_m": 43.31268310546875,
+    "elevation_max_m": 1355.6419677734375,
+    "elevation_quantiles_m": [
+      302.7923583984375,
+      570.3897705078125,
+      745.5023193359375,
+      878.72119140625,
+      1055.8631591796875
+    ],
+    "slope_quantiles_deg": [
+      13.514242506027221,
+      30.27042579650879,
+      42.45218467712402,
+      52.588111877441406,
+      64.11218605041503
+    ],
+    "relief_m": 753.07080078125,
+    "mean_slope_deg": 41.0445556640625,
+    "roughness_m": 40.76355743408203,
+    "gentle_fraction": 0.008068084716796875,
+    "steep_fraction": 0.8909492492675781,
+    "flat_high_fraction": 0.004543304443359375,
+    "floor_fraction": 0.17400360107421875,
+    "valley_depth_m": 210.10770577305664,
+    "valley_width": 0.15,
+    "valley_cross_depth_m": 0.0,
+    "ridge_height_m": 292.2280081777104,
+    "ridge_width": 0.4,
+    "ridge_cross_height_m": 80.73613547617708,
+    "unique_levels": 8403,
+    "max_step_m": 933.1119995117188,
+    "clipped_fraction": 0.0
+  },
+  "inference_s": 0.8943077999865636,
+  "processing_s": 0.04387449997011572,
+  "system": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.9",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5080",
+    "gpu_memory_gb": 15.9,
+    "packages": {
+      "torch": "2.7.1+cu128",
+      "diffusers": "0.36.0",
+      "peft": "0.17.1",
+      "transformers": "4.56.2",
+      "gradio": "6.2.0"
+    }
+  }
+}

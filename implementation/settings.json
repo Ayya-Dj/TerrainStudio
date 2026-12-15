@@ -1,0 +1,14 @@
+{
+  "base_model": "sd15",
+  "lora": {"run": "20261202-145243", "epoch": 20},
+  "rank": 8,
+  "epochs": 20,
+  "batch_size": 4,
+  "learning_rate": 0.0003,
+  "augment": true,
+  "training_seed": 1080915,
+  "steps": 30,
+  "guidance": 7,
+  "evaluation_prompts": 24,
+  "evaluation_seeds": [31, 47, 73]
+}

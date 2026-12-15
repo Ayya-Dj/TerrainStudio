@@ -1,0 +1,30 @@
+# Local Python environment and downloaded models
+.runtime/
+.venv/
+__pycache__/
+*.py[cod]
+/implementation/models/
+
+# Generated caches and interrupted runs
+/implementation/data/cache/
+/implementation/training/*/resume.pt
+*.part
+*.tmp
+
+# Full archives are distributed separately.
+*.rar
+
+# Only publish generated terrain files from user acceptance testing.
+/UAT-data/**
+!/UAT-data/**/
+!/UAT-data/tester*/outputs/*/heightmap.png
+!/UAT-data/tester*/outputs/*/metadata.json
+!/UAT-data/tester*/outputs/*/preview.html
+
+# Local settings and temporary files
+.env
+.env.*
+!.env.example
+~$*
+Thumbs.db
+.DS_Store

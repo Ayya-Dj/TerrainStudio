@@ -1,0 +1,74 @@
+{
+  "prompt": "valleys, high elevation, moderate slopes, rolling, moderate relief",
+  "mode": "Baseline",
+  "seed": 31,
+  "steps": 30,
+  "guidance": 7,
+  "resolution": 512,
+  "representation": "relative",
+  "base_model": "sd15",
+  "lora": null,
+  "scheduler": "PNDMScheduler",
+  "created": "2026-12-03T02:25:39+00:00",
+  "height_encoding": "16-bit PNG, 0 = -500 m, 65535 = 9000 m",
+  "pixel_spacing_m": 30.0,
+  "height_scale": {
+    "base_m": 3219.995361328125,
+    "range_m": 663.7060546875
+  },
+  "status": "ok",
+  "failures": [],
+  "measured_category": "hills",
+  "category_match": false,
+  "attribute_match": 0.5,
+  "measurements": {
+    "elevation_min_m": 3219.9814453125,
+    "elevation_max_m": 3844.6171875,
+    "elevation_quantiles_m": [
+      3351.1708984375,
+      3417.7080078125,
+      3494.609619140625,
+      3554.115966796875,
+      3626.7412109375
+    ],
+    "slope_quantiles_deg": [
+      12.521456718444824,
+      30.801397800445557,
+      47.72864532470703,
+      62.801889419555664,
+      76.33663063049316
+    ],
+    "relief_m": 275.5703125,
+    "mean_slope_deg": 46.3997688293457,
+    "roughness_m": 57.66086196899414,
+    "gentle_fraction": 0.00838470458984375,
+    "steep_fraction": 0.8801612854003906,
+    "flat_high_fraction": 0.005645751953125,
+    "floor_fraction": 0.25862884521484375,
+    "valley_depth_m": 82.14814290364575,
+    "valley_width": 0.4,
+    "valley_cross_depth_m": 15.475946802985618,
+    "ridge_height_m": 51.49499693508369,
+    "ridge_width": 0.35,
+    "ridge_cross_height_m": 22.152681029018368,
+    "unique_levels": 3700,
+    "max_step_m": 597.81787109375,
+    "clipped_fraction": 0.0
+  },
+  "inference_s": 1.9733286000264343,
+  "processing_s": 0.03744199997163378,
+  "system": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.9",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5080",
+    "gpu_memory_gb": 15.9,
+    "packages": {
+      "torch": "2.7.1+cu128",
+      "diffusers": "0.36.0",
+      "peft": "0.17.1",
+      "transformers": "4.56.2",
+      "gradio": "6.2.0"
+    }
+  }
+}

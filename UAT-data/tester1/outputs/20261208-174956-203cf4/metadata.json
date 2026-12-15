@@ -1,0 +1,78 @@
+{
+  "prompt": "mountains, high elevation, steep slopes, rugged, strong relief",
+  "mode": "LoRA",
+  "seed": 1405687646,
+  "steps": 30,
+  "guidance": 7.0,
+  "resolution": 512,
+  "representation": "relative",
+  "base_model": "sd15",
+  "lora": {
+    "run": "20261202-145243",
+    "epoch": 20
+  },
+  "scheduler": "PNDMScheduler",
+  "created": "2026-12-08T12:49:56+00:00",
+  "height_encoding": "16-bit PNG, 0 = -500 m, 65535 = 9000 m",
+  "pixel_spacing_m": 30.0,
+  "height_scale": {
+    "base_m": 2059.3688354492188,
+    "range_m": 1833.994384765625
+  },
+  "status": "ok",
+  "failures": [],
+  "measured_category": "mountains",
+  "category_match": true,
+  "attribute_match": 1.0,
+  "measurements": {
+    "elevation_min_m": 2059.426025390625,
+    "elevation_max_m": 3893.32421875,
+    "elevation_quantiles_m": [
+      2267.589599609375,
+      2732.478759765625,
+      3011.528076171875,
+      3246.219482421875,
+      3497.291259765625
+    ],
+    "slope_quantiles_deg": [
+      13.200198793411255,
+      29.001388549804688,
+      35.28483772277832,
+      39.806694984436035,
+      45.54584579467773
+    ],
+    "relief_m": 1229.70166015625,
+    "mean_slope_deg": 33.33744430541992,
+    "roughness_m": 17.04928207397461,
+    "gentle_fraction": 0.00972747802734375,
+    "steep_fraction": 0.8946609497070312,
+    "flat_high_fraction": 0.005008697509765625,
+    "floor_fraction": 0.16480255126953125,
+    "valley_depth_m": 735.5375894782624,
+    "valley_width": 0.25,
+    "valley_cross_depth_m": 109.88676315411476,
+    "ridge_height_m": 187.04997264548547,
+    "ridge_width": 0.15,
+    "ridge_cross_height_m": 102.00071993101119,
+    "unique_levels": 11847,
+    "max_step_m": 100.02294921875,
+    "clipped_fraction": 0.0
+  },
+  "inference_s": 2.146094600000197,
+  "processing_s": 0.034216900000046735,
+  "system": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.9",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5080",
+    "gpu_memory_gb": 15.9,
+    "packages": {
+      "torch": "2.7.1+cu128",
+      "diffusers": "0.36.0",
+      "peft": "0.17.1",
+      "transformers": "4.56.2",
+      "gradio": "6.2.0"
+    }
+  },
+  "preview_render_ms": 17.399999999906868
+}

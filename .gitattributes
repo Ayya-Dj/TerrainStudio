@@ -1,0 +1,7 @@
+# The LoRA loader verifies the exact bytes of the training manifest.
+implementation/data/manifest.jsonl -text
+
+*.png binary
+*.tif binary
+*.safetensors binary
+*.zip binary

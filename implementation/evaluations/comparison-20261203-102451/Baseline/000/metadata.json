@@ -1,0 +1,74 @@
+{
+  "prompt": "mountains, high elevation, moderate slopes, rugged, strong relief",
+  "mode": "Baseline",
+  "seed": 31,
+  "steps": 30,
+  "guidance": 7,
+  "resolution": 512,
+  "representation": "relative",
+  "base_model": "sd15",
+  "lora": null,
+  "scheduler": "PNDMScheduler",
+  "created": "2026-12-03T02:24:51+00:00",
+  "height_encoding": "16-bit PNG, 0 = -500 m, 65535 = 9000 m",
+  "pixel_spacing_m": 30.0,
+  "height_scale": {
+    "base_m": 1816.0117797851562,
+    "range_m": 1357.2652587890625
+  },
+  "status": "ok",
+  "failures": [],
+  "measured_category": "mountains",
+  "category_match": true,
+  "attribute_match": 0.75,
+  "measurements": {
+    "elevation_min_m": 1816.037109375,
+    "elevation_max_m": 3173.30419921875,
+    "elevation_quantiles_m": [
+      1938.2607666015626,
+      2158.72412109375,
+      2387.182373046875,
+      2552.4375,
+      2837.43017578125
+    ],
+    "slope_quantiles_deg": [
+      16.624509811401367,
+      44.672855377197266,
+      65.03847122192383,
+      76.34835052490234,
+      82.86920547485352
+    ],
+    "relief_m": 899.1694091796874,
+    "mean_slope_deg": 58.798789978027344,
+    "roughness_m": 118.46856689453125,
+    "gentle_fraction": 0.0055999755859375,
+    "steep_fraction": 0.9318771362304688,
+    "flat_high_fraction": 0.002445220947265625,
+    "floor_fraction": 0.2544364929199219,
+    "valley_depth_m": 290.9614075869604,
+    "valley_width": 0.4,
+    "valley_cross_depth_m": 62.6199636329452,
+    "ridge_height_m": 224.86528689004717,
+    "ridge_width": 0.3,
+    "ridge_cross_height_m": 0.0,
+    "unique_levels": 9205,
+    "max_step_m": 836.42333984375,
+    "clipped_fraction": 0.0
+  },
+  "inference_s": 3.054924600000959,
+  "processing_s": 0.1255331999855116,
+  "system": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.9",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5080",
+    "gpu_memory_gb": 15.9,
+    "packages": {
+      "torch": "2.7.1+cu128",
+      "diffusers": "0.36.0",
+      "peft": "0.17.1",
+      "transformers": "4.56.2",
+      "gradio": "6.2.0"
+    }
+  }
+}

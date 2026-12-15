@@ -1,0 +1,41 @@
+{
+  "load_s": 5.9796182999853045,
+  "peak_ram_gb": 5.86,
+  "peak_vram_gb": 0.0,
+  "heightmaps_already_made": 0,
+  "hardware": {
+    "cpu": "AMD Ryzen 7 9800X3D 8-Core Processor",
+    "cpu_cores": 8,
+    "cpu_threads": 16,
+    "cpu_max_mhz": 4700,
+    "ram_gb": 64,
+    "ram_modules": 2,
+    "ram_type": "DDR5",
+    "ram_mhz": 6000,
+    "disk": "Predator SSD GM7 2TB",
+    "disk_type": "SSD NVMe",
+    "gpu": "NVIDIA GeForce RTX 5080",
+    "gpu_driver": "621.40",
+    "gpu_memory_mb": "16303",
+    "gpu_max_core_mhz": "3090",
+    "gpu_max_memory_mhz": "15001",
+    "gpu_pcie_generation": "5",
+    "gpu_pcie_lanes": "16",
+    "gpu_power_limit_w": "360.00"
+  },
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.9",
+  "cuda": "12.8",
+  "packages": {
+    "torch": "2.7.1+cu128",
+    "diffusers": "0.36.0",
+    "peft": "0.17.1",
+    "transformers": "4.56.2",
+    "gradio": "6.2.0"
+  },
+  "base_model": "sd15",
+  "lora": {
+    "run": "20261202-145243",
+    "epoch": 20
+  }
+}

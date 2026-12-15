@@ -1,0 +1,77 @@
+{
+  "prompt": "plateaus, high elevation, gentle slopes, rolling, strong relief",
+  "mode": "LoRA",
+  "seed": 647818020,
+  "steps": 100,
+  "guidance": 7,
+  "resolution": 512,
+  "representation": "relative",
+  "base_model": "sd15",
+  "lora": {
+    "run": "20261202-145243",
+    "epoch": 20
+  },
+  "scheduler": "PNDMScheduler",
+  "created": "2026-12-09T07:01:14+00:00",
+  "height_encoding": "16-bit PNG, 0 = -500 m, 65535 = 9000 m",
+  "pixel_spacing_m": 30.0,
+  "height_scale": {
+    "base_m": 1524.3258056640625,
+    "range_m": 911.0206909179688
+  },
+  "status": "ok",
+  "failures": [],
+  "measured_category": "canyons",
+  "category_match": false,
+  "attribute_match": 0.25,
+  "measurements": {
+    "elevation_min_m": 1524.376220703125,
+    "elevation_max_m": 2385.877685546875,
+    "elevation_quantiles_m": [
+      1707.026611328125,
+      1926.64208984375,
+      1996.80322265625,
+      2081.315185546875,
+      2176.699462890625
+    ],
+    "slope_quantiles_deg": [
+      0.9788996577262878,
+      2.4161152839660645,
+      4.147987365722656,
+      8.168730735778809,
+      34.21754798889159
+    ],
+    "relief_m": 469.6728515625,
+    "mean_slope_deg": 8.002416610717773,
+    "roughness_m": 6.025213241577148,
+    "gentle_fraction": 0.5767593383789062,
+    "steep_fraction": 0.11473846435546875,
+    "flat_high_fraction": 0.4031715393066406,
+    "floor_fraction": 0.08749008178710938,
+    "valley_depth_m": 98.51719587482398,
+    "valley_width": 0.4,
+    "valley_cross_depth_m": 28.81820169285629,
+    "ridge_height_m": 106.98364117732353,
+    "ridge_width": 0.5,
+    "ridge_cross_height_m": 30.494883255905506,
+    "unique_levels": 5626,
+    "max_step_m": 54.3603515625,
+    "clipped_fraction": 0.0
+  },
+  "inference_s": 11.502503400000933,
+  "processing_s": 0.05676879999919038,
+  "system": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.9",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+    "gpu_memory_gb": 8.0,
+    "packages": {
+      "torch": "2.7.1+cu128",
+      "diffusers": "0.36.0",
+      "peft": "0.17.1",
+      "transformers": "4.56.2",
+      "gradio": "6.2.0"
+    }
+  }
+}

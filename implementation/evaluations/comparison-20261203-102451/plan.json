@@ -1,0 +1,41 @@
+{
+  "prompts": [
+    "mountains, high elevation, moderate slopes, rugged, strong relief",
+    "valleys, high elevation, gentle slopes, rolling, moderate relief",
+    "hills, high elevation, gentle slopes, rolling, moderate relief",
+    "canyons, high elevation, moderate slopes, rugged, moderate relief",
+    "plateaus, high elevation, gentle slopes, rolling, moderate relief",
+    "ridges, high elevation, gentle slopes, rolling, moderate relief",
+    "plains, high elevation, gentle slopes, rolling, subtle relief",
+    "mountains, high elevation, steep slopes, rugged, strong relief",
+    "valleys, high elevation, moderate slopes, rolling, moderate relief",
+    "hills, high elevation, moderate slopes, rolling, moderate relief",
+    "canyons, high elevation, moderate slopes, rugged, strong relief",
+    "plateaus, high elevation, gentle slopes, rolling, strong relief",
+    "ridges, high elevation, gentle slopes, rolling, strong relief",
+    "plains, high elevation, gentle slopes, smooth, subtle relief",
+    "mountains, mid elevation, moderate slopes, rugged, strong relief",
+    "valleys, high elevation, moderate slopes, rolling, strong relief",
+    "hills, high elevation, moderate slopes, rolling, strong relief",
+    "canyons, mid elevation, moderate slopes, rolling, strong relief",
+    "plateaus, high elevation, moderate slopes, rugged, moderate relief",
+    "ridges, high elevation, moderate slopes, rolling, moderate relief",
+    "plains, low elevation, gentle slopes, smooth, subtle relief",
+    "valleys, high elevation, moderate slopes, rugged, moderate relief",
+    "hills, high elevation, moderate slopes, rugged, moderate relief",
+    "canyons, mid elevation, moderate slopes, rugged, moderate relief"
+  ],
+  "seeds": [
+    31,
+    47,
+    73
+  ],
+  "steps": 30,
+  "guidance": 7,
+  "manifest_sha256": "6ac80c417d8fecd22d66ef29fd6b05d3d115ab7917ac44ae6fbb04d429ab1e58",
+  "base_model": "sd15",
+  "lora": {
+    "run": "20261202-145243",
+    "epoch": 20
+  }
+}

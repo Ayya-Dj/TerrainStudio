@@ -1,0 +1,205 @@
+2026-12-02 06:24:35  START  sd15, rank 8, learning rate 0.0001, 25 epochs
+2026-12-02 06:26:46  END    sd15, rank 8, learning rate 0.0001, 25 epochs: interrupted, 0 epochs, 2 min, run 20261202-062443
+2026-12-02 06:41:19  START  sd15, rank 8, learning rate 0.0001, 30 epochs, seed 1080915
+2026-12-02 07:56:20  END    sd15, rank 8, learning rate 0.0001, 30 epochs, seed 1080915: finished, 30 epochs, 75 min, run 20261202-064127
+2026-12-02 07:56:20  START  sd15, rank 8, learning rate 0.0003, 30 epochs, seed 1080915
+2026-12-02 08:46:50  END    sd15, rank 8, learning rate 0.0003, 30 epochs, seed 1080915: stopped early, 20 epochs, 51 min, run 20261202-075630
+2026-12-02 08:46:50  START  sd15, rank 8, learning rate 0.001, 30 epochs, seed 1080915
+2026-12-02 09:22:21  END    sd15, rank 8, learning rate 0.001, 30 epochs, seed 1080915: stopped early, 14 epochs, 36 min, run 20261202-084658
+2026-12-02 09:22:21  START  sd15, rank 8, learning rate 0.003, 30 epochs, seed 1080915
+2026-12-02 09:33:01  END    sd15, rank 8, learning rate 0.003, 30 epochs, seed 1080915: stopped early, 4 epochs, 11 min, run 20261202-092228
+2026-12-02 09:33:01  START  sd15, rank 8, learning rate 0.01, 30 epochs, seed 1080915
+2026-12-02 09:38:31  END    sd15, rank 8, learning rate 0.01, 30 epochs, seed 1080915: failed, 2 epochs, 6 min, run 20261202-093308
+2026-12-02 09:38:31  START  sd21, rank 8, learning rate 0.0001, 30 epochs, seed 1080915
+2026-12-02 10:45:32  END    sd21, rank 8, learning rate 0.0001, 30 epochs, seed 1080915: stopped early, 29 epochs, 67 min, run 20261202-093841
+2026-12-02 10:45:32  START  sd21, rank 8, learning rate 0.0003, 30 epochs, seed 1080915
+2026-12-02 11:52:32  END    sd21, rank 8, learning rate 0.0003, 30 epochs, seed 1080915: stopped early, 29 epochs, 67 min, run 20261202-104540
+2026-12-02 11:52:33  START  sd21, rank 8, learning rate 0.001, 30 epochs, seed 1080915
+2026-12-02 12:23:03  END    sd21, rank 8, learning rate 0.001, 30 epochs, seed 1080915: stopped early, 13 epochs, 31 min, run 20261202-115240
+2026-12-02 12:23:03  START  sd21, rank 8, learning rate 0.003, 30 epochs, seed 1080915
+2026-12-02 12:39:03  END    sd21, rank 8, learning rate 0.003, 30 epochs, seed 1080915: failed, 6 epochs, 16 min, run 20261202-122323
+2026-12-02 12:39:03  START  sd21, rank 8, learning rate 0.01, 30 epochs, seed 1080915
+2026-12-02 12:46:23  END    sd21, rank 8, learning rate 0.01, 30 epochs, seed 1080915: failed, 2 epochs, 7 min, run 20261202-123912
+2026-12-02 12:46:23  START  sd15, rank 4, learning rate 0.0003, 30 epochs, seed 1080915
+2026-12-02 13:37:14  END    sd15, rank 4, learning rate 0.0003, 30 epochs, seed 1080915: stopped early, 20 epochs, 51 min, run 20261202-124632
+2026-12-02 13:37:14  START  sd15, rank 16, learning rate 0.0003, 30 epochs, seed 1080915
+2026-12-02 14:52:34  END    sd15, rank 16, learning rate 0.0003, 30 epochs, seed 1080915: finished, 30 epochs, 75 min, run 20261202-133723
+2026-12-02 14:52:34  START  sd15, rank 32, learning rate 0.0003, 30 epochs, seed 1080915
+2026-12-02 16:02:55  END    sd15, rank 32, learning rate 0.0003, 30 epochs, seed 1080915: stopped early, 28 epochs, 70 min, run 20261202-145243
+2026-12-02 16:02:55  START  sd21, rank 4, learning rate 0.0003, 30 epochs, seed 1080915
+2026-12-02 17:05:26  END    sd21, rank 4, learning rate 0.0003, 30 epochs, seed 1080915: stopped early, 27 epochs, 63 min, run 20261202-160304
+2026-12-02 17:05:26  START  sd21, rank 16, learning rate 0.0003, 30 epochs, seed 1080915
+2026-12-02 18:13:56  END    sd21, rank 16, learning rate 0.0003, 30 epochs, seed 1080915: stopped early, 28 epochs, 69 min, run 20261202-170547
+2026-12-02 18:13:56  START  sd21, rank 32, learning rate 0.0003, 30 epochs, seed 1080915
+2026-12-02 19:19:47  END    sd21, rank 32, learning rate 0.0003, 30 epochs, seed 1080915: stopped early, 28 epochs, 66 min, run 20261202-181407
+2026-12-02 19:19:47  START  sd15, rank 4, learning rate 0.0001, 30 epochs, seed 1080915
+2026-12-02 20:37:28  END    sd15, rank 4, learning rate 0.0001, 30 epochs, seed 1080915: finished, 30 epochs, 78 min, run 20261202-191956
+2026-12-02 20:37:28  START  sd15, rank 4, learning rate 0.001, 30 epochs, seed 1080915
+2026-12-02 21:09:28  END    sd15, rank 4, learning rate 0.001, 30 epochs, seed 1080915: stopped early, 12 epochs, 32 min, run 20261202-203739
+2026-12-02 21:09:28  START  sd15, rank 4, learning rate 0.003, 30 epochs, seed 1080915
+2026-12-02 21:32:48  END    sd15, rank 4, learning rate 0.003, 30 epochs, seed 1080915: stopped early, 9 epochs, 23 min, run 20261202-210937
+2026-12-02 21:32:49  START  sd15, rank 4, learning rate 0.01, 30 epochs, seed 1080915
+2026-12-02 21:42:29  END    sd15, rank 4, learning rate 0.01, 30 epochs, seed 1080915: failed, 3 epochs, 10 min, run 20261202-213257
+2026-12-02 21:42:29  START  sd15, rank 16, learning rate 0.0001, 30 epochs, seed 1080915
+2026-12-02 23:01:09  END    sd15, rank 16, learning rate 0.0001, 30 epochs, seed 1080915: finished, 30 epochs, 79 min, run 20261202-214238
+2026-12-02 23:01:09  START  sd15, rank 16, learning rate 0.001, 30 epochs, seed 1080915
+2026-12-02 23:34:40  END    sd15, rank 16, learning rate 0.001, 30 epochs, seed 1080915: stopped early, 12 epochs, 34 min, run 20261202-230119
+2026-12-02 23:34:40  START  sd15, rank 16, learning rate 0.003, 30 epochs, seed 1080915
+2026-12-02 23:49:10  END    sd15, rank 16, learning rate 0.003, 30 epochs, seed 1080915: stopped early, 5 epochs, 15 min, run 20261202-233449
+2026-12-02 23:49:10  START  sd15, rank 16, learning rate 0.01, 30 epochs, seed 1080915
+2026-12-02 23:55:00  END    sd15, rank 16, learning rate 0.01, 30 epochs, seed 1080915: failed, 2 epochs, 6 min, run 20261202-234919
+2026-12-02 23:55:00  START  sd15, rank 32, learning rate 0.0001, 30 epochs, seed 1080915
+2026-12-03 01:17:51  END    sd15, rank 32, learning rate 0.0001, 30 epochs, seed 1080915: finished, 30 epochs, 83 min, run 20261202-235509
+2026-12-03 01:17:51  START  sd15, rank 32, learning rate 0.001, 30 epochs, seed 1080915
+2026-12-03 01:51:21  END    sd15, rank 32, learning rate 0.001, 30 epochs, seed 1080915: stopped early, 12 epochs, 34 min, run 20261203-011801
+2026-12-03 01:51:21  START  sd15, rank 32, learning rate 0.003, 30 epochs, seed 1080915
+2026-12-03 01:59:31  END    sd15, rank 32, learning rate 0.003, 30 epochs, seed 1080915: failed, 2 epochs, 8 min, run 20261203-015130
+2026-12-03 01:59:31  START  sd15, rank 32, learning rate 0.01, 30 epochs, seed 1080915
+2026-12-03 02:01:21  END    sd15, rank 32, learning rate 0.01, 30 epochs, seed 1080915: failed, 0 epochs, 2 min, run 20261203-015941
+2026-12-03 02:01:22  START  sd21, rank 4, learning rate 0.0001, 30 epochs, seed 1080915
+2026-12-03 03:10:22  END    sd21, rank 4, learning rate 0.0001, 30 epochs, seed 1080915: stopped early, 29 epochs, 69 min, run 20261203-020131
+2026-12-03 03:10:22  START  sd21, rank 4, learning rate 0.001, 30 epochs, seed 1080915
+2026-12-03 03:40:53  END    sd21, rank 4, learning rate 0.001, 30 epochs, seed 1080915: stopped early, 13 epochs, 31 min, run 20261203-031032
+2026-12-03 03:40:53  START  sd21, rank 4, learning rate 0.003, 30 epochs, seed 1080915
+2026-12-03 03:53:03  END    sd21, rank 4, learning rate 0.003, 30 epochs, seed 1080915: stopped early, 5 epochs, 12 min, run 20261203-034101
+2026-12-03 03:53:03  START  sd21, rank 4, learning rate 0.01, 30 epochs, seed 1080915
+2026-12-03 03:57:03  END    sd21, rank 4, learning rate 0.01, 30 epochs, seed 1080915: failed, 1 epochs, 4 min, run 20261203-035312
+2026-12-03 03:57:03  START  sd21, rank 16, learning rate 0.0001, 30 epochs, seed 1080915
+2026-12-03 05:04:04  END    sd21, rank 16, learning rate 0.0001, 30 epochs, seed 1080915: stopped early, 29 epochs, 67 min, run 20261203-035712
+2026-12-03 05:04:04  START  sd21, rank 16, learning rate 0.001, 30 epochs, seed 1080915
+2026-12-03 05:32:14  END    sd21, rank 16, learning rate 0.001, 30 epochs, seed 1080915: stopped early, 12 epochs, 28 min, run 20261203-050413
+2026-12-03 05:32:14  START  sd21, rank 16, learning rate 0.003, 30 epochs, seed 1080915
+2026-12-03 05:40:54  END    sd21, rank 16, learning rate 0.003, 30 epochs, seed 1080915: failed, 3 epochs, 9 min, run 20261203-053235
+2026-12-03 05:40:54  START  sd21, rank 16, learning rate 0.01, 30 epochs, seed 1080915
+2026-12-03 05:43:24  END    sd21, rank 16, learning rate 0.01, 30 epochs, seed 1080915: failed, 0 epochs, 3 min, run 20261203-054104
+2026-12-03 05:43:24  START  sd21, rank 32, learning rate 0.0001, 30 epochs, seed 1080915
+2026-12-03 06:50:25  END    sd21, rank 32, learning rate 0.0001, 30 epochs, seed 1080915: stopped early, 29 epochs, 67 min, run 20261203-054334
+2026-12-03 06:50:25  START  sd21, rank 32, learning rate 0.001, 30 epochs, seed 1080915
+2026-12-03 07:09:25  END    sd21, rank 32, learning rate 0.001, 30 epochs, seed 1080915: stopped early, 8 epochs, 19 min, run 20261203-065034
+2026-12-03 07:09:25  START  sd21, rank 32, learning rate 0.003, 30 epochs, seed 1080915
+2026-12-03 07:15:15  END    sd21, rank 32, learning rate 0.003, 30 epochs, seed 1080915: failed, 2 epochs, 6 min, run 20261203-070934
+2026-12-03 07:15:16  START  sd21, rank 32, learning rate 0.01, 30 epochs, seed 1080915
+2026-12-03 07:15:56  END    sd21, rank 32, learning rate 0.01, 30 epochs, seed 1080915: failed, 0 epochs, 1 min, run 20261203-071525
+2026-12-03 07:15:56  COMPARE 1/120  sd15, rank 8, learning rate 0.0001, epoch 5  (run 20261202-064127)
+2026-12-03 07:20:26  COMPARE 2/120  sd15, rank 8, learning rate 0.0001, epoch 10  (run 20261202-064127)
+2026-12-03 07:24:46  COMPARE 3/120  sd15, rank 8, learning rate 0.0001, epoch 15  (run 20261202-064127)
+2026-12-03 07:29:16  COMPARE 4/120  sd15, rank 8, learning rate 0.0001, epoch 20  (run 20261202-064127)
+2026-12-03 07:33:46  COMPARE 5/120  sd15, rank 8, learning rate 0.0001, epoch 25  (run 20261202-064127)
+2026-12-03 07:38:16  COMPARE 6/120  sd15, rank 8, learning rate 0.0001, epoch 30  (run 20261202-064127)
+2026-12-03 07:42:46  COMPARE 7/120  sd15, rank 8, learning rate 0.0003, epoch 5  (run 20261202-075630)
+2026-12-03 07:47:16  COMPARE 8/120  sd15, rank 8, learning rate 0.0003, epoch 10  (run 20261202-075630)
+2026-12-03 07:51:46  COMPARE 9/120  sd15, rank 8, learning rate 0.0003, epoch 15  (run 20261202-075630)
+2026-12-03 07:56:16  COMPARE 10/120  sd15, rank 8, learning rate 0.0003, epoch 20  (run 20261202-075630)
+2026-12-03 08:00:46  COMPARE 11/120  sd15, rank 8, learning rate 0.001, epoch 5  (run 20261202-084658)
+2026-12-03 08:05:06  COMPARE 12/120  sd15, rank 8, learning rate 0.001, epoch 10  (run 20261202-084658)
+2026-12-03 08:09:27  COMPARE 13/120  sd15, rank 8, learning rate 0.001, epoch 14  (run 20261202-084658)
+2026-12-03 08:13:57  COMPARE 14/120  sd15, rank 8, learning rate 0.003, epoch 4  (run 20261202-092228)
+2026-12-03 08:18:17  COMPARE 15/120  sd21, rank 8, learning rate 0.0001, epoch 5  (run 20261202-093841)
+2026-12-03 08:22:37  COMPARE 16/120  sd21, rank 8, learning rate 0.0001, epoch 10  (run 20261202-093841)
+2026-12-03 08:26:57  COMPARE 17/120  sd21, rank 8, learning rate 0.0001, epoch 15  (run 20261202-093841)
+2026-12-03 08:31:17  COMPARE 18/120  sd21, rank 8, learning rate 0.0001, epoch 20  (run 20261202-093841)
+2026-12-03 08:35:37  COMPARE 19/120  sd21, rank 8, learning rate 0.0001, epoch 25  (run 20261202-093841)
+2026-12-03 08:39:57  COMPARE 20/120  sd21, rank 8, learning rate 0.0001, epoch 29  (run 20261202-093841)
+2026-12-03 08:44:17  COMPARE 21/120  sd21, rank 8, learning rate 0.0003, epoch 5  (run 20261202-104540)
+2026-12-03 08:48:37  COMPARE 22/120  sd21, rank 8, learning rate 0.0003, epoch 10  (run 20261202-104540)
+2026-12-03 08:52:57  COMPARE 23/120  sd21, rank 8, learning rate 0.0003, epoch 15  (run 20261202-104540)
+2026-12-03 08:57:17  COMPARE 24/120  sd21, rank 8, learning rate 0.0003, epoch 20  (run 20261202-104540)
+2026-12-03 09:01:37  COMPARE 25/120  sd21, rank 8, learning rate 0.0003, epoch 25  (run 20261202-104540)
+2026-12-03 09:05:57  COMPARE 26/120  sd21, rank 8, learning rate 0.0003, epoch 29  (run 20261202-104540)
+2026-12-03 09:10:17  COMPARE 27/120  sd21, rank 8, learning rate 0.001, epoch 5  (run 20261202-115240)
+2026-12-03 09:14:37  COMPARE 28/120  sd21, rank 8, learning rate 0.001, epoch 10  (run 20261202-115240)
+2026-12-03 09:18:57  COMPARE 29/120  sd21, rank 8, learning rate 0.001, epoch 13  (run 20261202-115240)
+2026-12-03 09:23:17  COMPARE 30/120  sd15, rank 4, learning rate 0.0003, epoch 5  (run 20261202-124632)
+2026-12-03 09:27:47  COMPARE 31/120  sd15, rank 4, learning rate 0.0003, epoch 10  (run 20261202-124632)
+2026-12-03 09:32:07  COMPARE 32/120  sd15, rank 4, learning rate 0.0003, epoch 15  (run 20261202-124632)
+2026-12-03 09:36:37  COMPARE 33/120  sd15, rank 4, learning rate 0.0003, epoch 20  (run 20261202-124632)
+2026-12-03 09:41:07  COMPARE 34/120  sd15, rank 16, learning rate 0.0003, epoch 5  (run 20261202-133723)
+2026-12-03 09:45:37  COMPARE 35/120  sd15, rank 16, learning rate 0.0003, epoch 10  (run 20261202-133723)
+2026-12-03 09:50:07  COMPARE 36/120  sd15, rank 16, learning rate 0.0003, epoch 15  (run 20261202-133723)
+2026-12-03 09:54:47  COMPARE 37/120  sd15, rank 16, learning rate 0.0003, epoch 20  (run 20261202-133723)
+2026-12-03 10:00:07  COMPARE 38/120  sd15, rank 16, learning rate 0.0003, epoch 25  (run 20261202-133723)
+2026-12-03 10:05:27  COMPARE 39/120  sd15, rank 16, learning rate 0.0003, epoch 30  (run 20261202-133723)
+2026-12-03 10:10:15  COMPARE 40/120  sd15, rank 32, learning rate 0.0003, epoch 5  (run 20261202-145243)
+2026-12-03 10:15:05  COMPARE 41/120  sd15, rank 32, learning rate 0.0003, epoch 10  (run 20261202-145243)
+2026-12-03 10:20:05  COMPARE 42/120  sd15, rank 32, learning rate 0.0003, epoch 15  (run 20261202-145243)
+2026-12-03 10:24:45  COMPARE 43/120  sd15, rank 32, learning rate 0.0003, epoch 20  (run 20261202-145243)
+2026-12-03 10:29:35  COMPARE 44/120  sd15, rank 32, learning rate 0.0003, epoch 25  (run 20261202-145243)
+2026-12-03 10:34:15  COMPARE 45/120  sd15, rank 32, learning rate 0.0003, epoch 28  (run 20261202-145243)
+2026-12-03 10:38:55  COMPARE 46/120  sd21, rank 4, learning rate 0.0003, epoch 5  (run 20261202-160304)
+2026-12-03 10:43:25  COMPARE 47/120  sd21, rank 4, learning rate 0.0003, epoch 10  (run 20261202-160304)
+2026-12-03 10:48:15  COMPARE 48/120  sd21, rank 4, learning rate 0.0003, epoch 15  (run 20261202-160304)
+2026-12-03 10:53:05  COMPARE 49/120  sd21, rank 4, learning rate 0.0003, epoch 20  (run 20261202-160304)
+2026-12-03 10:57:55  COMPARE 50/120  sd21, rank 4, learning rate 0.0003, epoch 25  (run 20261202-160304)
+2026-12-03 11:02:45  COMPARE 51/120  sd21, rank 4, learning rate 0.0003, epoch 27  (run 20261202-160304)
+2026-12-03 11:07:35  COMPARE 52/120  sd21, rank 16, learning rate 0.0003, epoch 5  (run 20261202-170547)
+2026-12-03 11:12:25  COMPARE 53/120  sd21, rank 16, learning rate 0.0003, epoch 10  (run 20261202-170547)
+2026-12-03 11:17:15  COMPARE 54/120  sd21, rank 16, learning rate 0.0003, epoch 15  (run 20261202-170547)
+2026-12-03 11:21:55  COMPARE 55/120  sd21, rank 16, learning rate 0.0003, epoch 20  (run 20261202-170547)
+2026-12-03 11:26:45  COMPARE 56/120  sd21, rank 16, learning rate 0.0003, epoch 25  (run 20261202-170547)
+2026-12-03 11:31:35  COMPARE 57/120  sd21, rank 16, learning rate 0.0003, epoch 28  (run 20261202-170547)
+2026-12-03 11:36:25  COMPARE 58/120  sd21, rank 32, learning rate 0.0003, epoch 5  (run 20261202-181407)
+2026-12-03 11:41:15  COMPARE 59/120  sd21, rank 32, learning rate 0.0003, epoch 10  (run 20261202-181407)
+2026-12-03 11:46:05  COMPARE 60/120  sd21, rank 32, learning rate 0.0003, epoch 15  (run 20261202-181407)
+2026-12-03 11:50:55  COMPARE 61/120  sd21, rank 32, learning rate 0.0003, epoch 20  (run 20261202-181407)
+2026-12-03 11:55:35  COMPARE 62/120  sd21, rank 32, learning rate 0.0003, epoch 25  (run 20261202-181407)
+2026-12-03 12:00:25  COMPARE 63/120  sd21, rank 32, learning rate 0.0003, epoch 28  (run 20261202-181407)
+2026-12-03 12:05:15  COMPARE 64/120  sd15, rank 4, learning rate 0.0001, epoch 5  (run 20261202-191956)
+2026-12-03 12:10:25  COMPARE 65/120  sd15, rank 4, learning rate 0.0001, epoch 10  (run 20261202-191956)
+2026-12-03 12:15:06  COMPARE 66/120  sd15, rank 4, learning rate 0.0001, epoch 15  (run 20261202-191956)
+2026-12-03 12:19:36  COMPARE 67/120  sd15, rank 4, learning rate 0.0001, epoch 20  (run 20261202-191956)
+2026-12-03 12:24:16  COMPARE 68/120  sd15, rank 4, learning rate 0.0001, epoch 25  (run 20261202-191956)
+2026-12-03 12:28:46  COMPARE 69/120  sd15, rank 4, learning rate 0.0001, epoch 30  (run 20261202-191956)
+2026-12-03 12:33:16  COMPARE 70/120  sd15, rank 4, learning rate 0.001, epoch 5  (run 20261202-203739)
+2026-12-03 12:37:46  COMPARE 71/120  sd15, rank 4, learning rate 0.001, epoch 10  (run 20261202-203739)
+2026-12-03 12:42:16  COMPARE 72/120  sd15, rank 4, learning rate 0.001, epoch 12  (run 20261202-203739)
+2026-12-03 12:46:46  COMPARE 73/120  sd15, rank 4, learning rate 0.003, epoch 5  (run 20261202-210937)
+2026-12-03 12:51:16  COMPARE 74/120  sd15, rank 4, learning rate 0.003, epoch 9  (run 20261202-210937)
+2026-12-03 12:55:46  COMPARE 75/120  sd15, rank 16, learning rate 0.0001, epoch 5  (run 20261202-214238)
+2026-12-03 13:00:16  COMPARE 76/120  sd15, rank 16, learning rate 0.0001, epoch 10  (run 20261202-214238)
+2026-12-03 13:04:46  COMPARE 77/120  sd15, rank 16, learning rate 0.0001, epoch 15  (run 20261202-214238)
+2026-12-03 13:09:16  COMPARE 78/120  sd15, rank 16, learning rate 0.0001, epoch 20  (run 20261202-214238)
+2026-12-03 13:13:46  COMPARE 79/120  sd15, rank 16, learning rate 0.0001, epoch 25  (run 20261202-214238)
+2026-12-03 13:18:16  COMPARE 80/120  sd15, rank 16, learning rate 0.0001, epoch 30  (run 20261202-214238)
+2026-12-03 13:22:46  COMPARE 81/120  sd15, rank 16, learning rate 0.001, epoch 5  (run 20261202-230119)
+2026-12-03 13:27:16  COMPARE 82/120  sd15, rank 16, learning rate 0.001, epoch 10  (run 20261202-230119)
+2026-12-03 13:31:46  COMPARE 83/120  sd15, rank 16, learning rate 0.001, epoch 12  (run 20261202-230119)
+2026-12-03 13:36:16  COMPARE 84/120  sd15, rank 16, learning rate 0.003, epoch 5  (run 20261202-233449)
+2026-12-03 13:40:46  COMPARE 85/120  sd15, rank 32, learning rate 0.0001, epoch 5  (run 20261202-235509)
+2026-12-03 13:45:16  COMPARE 86/120  sd15, rank 32, learning rate 0.0001, epoch 10  (run 20261202-235509)
+2026-12-03 13:49:46  COMPARE 87/120  sd15, rank 32, learning rate 0.0001, epoch 15  (run 20261202-235509)
+2026-12-03 13:54:16  COMPARE 88/120  sd15, rank 32, learning rate 0.0001, epoch 20  (run 20261202-235509)
+2026-12-03 13:58:47  COMPARE 89/120  sd15, rank 32, learning rate 0.0001, epoch 25  (run 20261202-235509)
+2026-12-03 14:03:17  COMPARE 90/120  sd15, rank 32, learning rate 0.0001, epoch 30  (run 20261202-235509)
+2026-12-03 14:07:47  COMPARE 91/120  sd15, rank 32, learning rate 0.001, epoch 5  (run 20261203-011801)
+2026-12-03 14:12:17  COMPARE 92/120  sd15, rank 32, learning rate 0.001, epoch 10  (run 20261203-011801)
+2026-12-03 14:16:47  COMPARE 93/120  sd15, rank 32, learning rate 0.001, epoch 12  (run 20261203-011801)
+2026-12-03 14:21:17  COMPARE 94/120  sd21, rank 4, learning rate 0.0001, epoch 5  (run 20261203-020131)
+2026-12-03 14:25:37  COMPARE 95/120  sd21, rank 4, learning rate 0.0001, epoch 10  (run 20261203-020131)
+2026-12-03 14:29:57  COMPARE 96/120  sd21, rank 4, learning rate 0.0001, epoch 15  (run 20261203-020131)
+2026-12-03 14:34:17  COMPARE 97/120  sd21, rank 4, learning rate 0.0001, epoch 20  (run 20261203-020131)
+2026-12-03 14:38:37  COMPARE 98/120  sd21, rank 4, learning rate 0.0001, epoch 25  (run 20261203-020131)
+2026-12-03 14:42:57  COMPARE 99/120  sd21, rank 4, learning rate 0.0001, epoch 29  (run 20261203-020131)
+2026-12-03 14:47:17  COMPARE 100/120  sd21, rank 4, learning rate 0.001, epoch 5  (run 20261203-031032)
+2026-12-03 14:51:37  COMPARE 101/120  sd21, rank 4, learning rate 0.001, epoch 10  (run 20261203-031032)
+2026-12-03 14:55:57  COMPARE 102/120  sd21, rank 4, learning rate 0.001, epoch 13  (run 20261203-031032)
+2026-12-03 15:00:17  COMPARE 103/120  sd21, rank 4, learning rate 0.003, epoch 5  (run 20261203-034101)
+2026-12-03 15:04:37  COMPARE 104/120  sd21, rank 16, learning rate 0.0001, epoch 5  (run 20261203-035712)
+2026-12-03 15:09:07  COMPARE 105/120  sd21, rank 16, learning rate 0.0001, epoch 10  (run 20261203-035712)
+2026-12-03 15:13:37  COMPARE 106/120  sd21, rank 16, learning rate 0.0001, epoch 15  (run 20261203-035712)
+2026-12-03 15:17:57  COMPARE 107/120  sd21, rank 16, learning rate 0.0001, epoch 20  (run 20261203-035712)
+2026-12-03 15:22:17  COMPARE 108/120  sd21, rank 16, learning rate 0.0001, epoch 25  (run 20261203-035712)
+2026-12-03 15:26:47  COMPARE 109/120  sd21, rank 16, learning rate 0.0001, epoch 29  (run 20261203-035712)
+2026-12-03 15:31:07  COMPARE 110/120  sd21, rank 16, learning rate 0.001, epoch 5  (run 20261203-050413)
+2026-12-03 15:35:37  COMPARE 111/120  sd21, rank 16, learning rate 0.001, epoch 10  (run 20261203-050413)
+2026-12-03 15:39:57  COMPARE 112/120  sd21, rank 16, learning rate 0.001, epoch 12  (run 20261203-050413)
+2026-12-03 15:44:27  COMPARE 113/120  sd21, rank 32, learning rate 0.0001, epoch 5  (run 20261203-054334)
+2026-12-03 15:48:48  COMPARE 114/120  sd21, rank 32, learning rate 0.0001, epoch 10  (run 20261203-054334)
+2026-12-03 15:53:08  COMPARE 115/120  sd21, rank 32, learning rate 0.0001, epoch 15  (run 20261203-054334)
+2026-12-03 15:57:18  COMPARE 116/120  sd21, rank 32, learning rate 0.0001, epoch 20  (run 20261203-054334)
+2026-12-03 16:01:38  COMPARE 117/120  sd21, rank 32, learning rate 0.0001, epoch 25  (run 20261203-054334)
+2026-12-03 16:05:58  COMPARE 118/120  sd21, rank 32, learning rate 0.0001, epoch 29  (run 20261203-054334)
+2026-12-03 16:10:18  COMPARE 119/120  sd21, rank 32, learning rate 0.001, epoch 5  (run 20261203-065034)
+2026-12-03 16:14:38  COMPARE 120/120  sd21, rank 32, learning rate 0.001, epoch 8  (run 20261203-065034)
+2026-12-03 17:14:36  RECHECK 1/2  sd15, run 20261202-145243, epoch 20, seeds [1082422027, 3084023458, 3382445191, 1025000869, 1381793468]
+2026-12-03 17:49:37  RECHECK 1/2  sd15, run 20261202-145243, epoch 20, seeds [1082422027, 3084023458, 3382445191, 1025000869, 1381793468]
+2026-12-03 17:56:57  RECHECK 2/2  sd21, run 20261202-170547, epoch 20, seeds [1082422027, 3084023458, 3382445191, 1025000869, 1381793468]

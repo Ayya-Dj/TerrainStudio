@@ -1,0 +1,17 @@
+Elevation source
+Copernicus DEM GLO-30 Public (2021 release), distributed by Sinergise on AWS.
+https://registry.opendata.aws/copernicus-dem/
+https://doi.org/10.5270/ESA-c5d3d65
+Licence and notices: https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM
+
+produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved
+
+Modifications include cropping, resampling to a nominal 30 m grid using the local WGS84 scale, global scaling to unsigned 16-bit, land cover screening and measurement-derived labels. Source URLs and acquisition dates are retained per sample.
+
+Screening layer
+ESA WorldCover 2021 v200, Zanaga et al. (2022), https://doi.org/10.5281/zenodo.7254221
+© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium.
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+https://esa-worldcover.org/en/data-access
+Only the Copernicus DEM supplies training heights. WorldCover classes determine candidate eligibility.
+

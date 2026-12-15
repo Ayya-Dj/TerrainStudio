@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Interactive terrain</title>
+<style>
+:root { --sky-top: #f8fafc; --sky-bottom: #dbe3ec; --bar: #ffffff; --line: #d5dce4; --ink: #171c24; --muted: #566270; }
+@media (prefers-color-scheme: dark) {
+  :root { --sky-top: #27303c; --sky-bottom: #10141a; --bar: #171c24; --line: #2c3541; --ink: #e6eaf0; --muted: #a3adba; }
+}
+html, body { height: 100%; margin: 0; }
+body {
+  display: flex; flex-direction: column; overflow: hidden; color: var(--ink);
+  background: linear-gradient(var(--sky-top), var(--sky-bottom)); font: 13px "Segoe UI", sans-serif;
+}
+main { position: relative; flex: 1; }
+canvas { display: block; width: 100%; height: 100%; cursor: grab; }
+.hint { position: absolute; top: 8px; left: 10px; color: var(--muted); pointer-events: none; }
+footer { height: 40px; display: flex; align-items: center; gap: 8px; padding: 0 8px; background: var(--bar); border-top: 1px solid var(--line); white-space: nowrap; }
+button, select { height: 26px; font: inherit; color: var(--ink); background: var(--bar); border: 1px solid var(--line); border-radius: 4px; }
+output { margin-left: auto; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <canvas></canvas>
+  <div class="hint" id="hint"></div>
+</main>
+<footer>
+  <button id="reset" type="button">Reset view</button>
+  <label for="height">Height scale</label>
+  <select id="height">
+    <option value="auto">Auto</option>
+    <option value="1">True scale</option>
+    <option value="2">×2</option>
+    <option value="5">×5</option>
+    <option value="10">×10</option>
+    <option value="20">×20</option>
+  </select>
+  <output title="Time taken to draw the 3D preview">Preparing…</output>
+</footer>
+<script>
+"use strict";
+const started = performance.now();
+const {n, extent, floor, ceiling, data} = __TERRAIN__;   // model.py puts the terrain here: grid size, width in metres, height scale and heights
+const canvas = document.querySelector("canvas"), timeLabel = document.querySelector("output");
+const hint = document.getElementById("hint"), reset = document.getElementById("reset"), choice = document.getElementById("height");
+const HOME = {yaw: -0.6, pitch: 0.6};   // the starting view: turned a little and looking down at about 35°
+
+// 4 x 4 matrices that place the camera, in the column order WebGL expects.
+function perspective(fov, aspect, near, far) {
+  const f = 1 / Math.tan(fov / 2), d = 1 / (near - far);
+  return [f / aspect, 0, 0, 0, 0, f, 0, 0, 0, 0, (far + near) * d, -1, 0, 0, 2 * far * near * d, 0];
+}
+function lookAtCentre(eye) {
+  const length = Math.hypot(...eye), z = eye.map(v => v / length);
+  const flat = Math.hypot(z[2], z[0]), x = [z[2] / flat, 0, -z[0] / flat];
+  const y = [z[1] * x[2], z[2] * x[0] - z[0] * x[2], -z[1] * x[0]];
+  const dot = a => -(a[0] * eye[0] + a[1] * eye[1] + a[2] * eye[2]);
+  return [x[0], y[0], z[0], 0, x[1], y[1], z[1], 0, x[2], y[2], z[2], 0, dot(x), dot(y), dot(z), 1];
+}
+function multiply(a, b) {
+  const out = new Float32Array(16);
+  for (let c = 0; c < 4; c++) for (let r = 0; r < 4; r++)
+    out[c * 4 + r] = a[r] * b[c * 4] + a[4 + r] * b[c * 4 + 1] + a[8 + r] * b[c * 4 + 2] + a[12 + r] * b[c * 4 + 3];
+  return out;
+}
+
+function main() {
+  const gl = canvas.getContext("webgl", {antialias: true, alpha: true});
+  if (!gl) throw Error("The 3D preview needs WebGL. Turn on hardware acceleration in your browser settings, then reload.");
+
+  // Two small GPU programs (shaders): one places each corner of the mesh, one colours it. The surface runs from
+  // dark green (lowest) to sand (highest), lit by its slope; the side walls are grey.
+  const program = gl.createProgram();
+  const shaders = [
+    [gl.VERTEX_SHADER, `attribute vec3 position; attribute float light; attribute float tone;
+      uniform mat4 view; varying float vLight; varying float vTone;
+      void main() { gl_Position = view * vec4(position, 1.0); vLight = light; vTone = tone; }`],
+    [gl.FRAGMENT_SHADER, `precision mediump float; varying float vLight; varying float vTone;
+      void main() {
+        vec3 colour = vTone < 0.0 ? vec3(0.44, 0.46, 0.45) : mix(vec3(0.25, 0.35, 0.30), vec3(0.85, 0.80, 0.60), vTone);
+        gl_FragColor = vec4(colour * vLight, 1.0);
+      }`]];
+  for (const [kind, source] of shaders) {
+    const shader = gl.createShader(kind);
+    gl.shaderSource(shader, source);
+    gl.compileShader(shader);
+    if (!gl.getShaderParameter(shader, gl.COMPILE_STATUS)) throw Error(gl.getShaderInfoLog(shader));
+    gl.attachShader(program, shader);
+  }
+  gl.linkProgram(program);
+  if (!gl.getProgramParameter(program, gl.LINK_STATUS)) throw Error(gl.getProgramInfoLog(program));
+  gl.useProgram(program);
+  const attributes = [["position", 3, 0], ["light", 1, 12], ["tone", 1, 16]].map(([name, size, offset]) => {
+    const location = gl.getAttribLocation(program, name);
+    gl.enableVertexAttribArray(location);
+    return [location, size, offset];
+  });
+  const view = gl.getUniformLocation(program, "view");
+  function use(buffer) {  // every vertex is 5 numbers: x, y, z, light, tone
+    gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
+    for (const [location, size, offset] of attributes) gl.vertexAttribPointer(location, size, gl.FLOAT, false, 20, offset);
+  }
+
+  // The heights in metres, from the 16-bit values.
+  const cell = extent / n, bytes = atob(data), metres = new Float32Array(n * n);
+  let low = Infinity, high = -Infinity;
+  for (let i = 0; i < n * n; i++) {
+    const value = bytes.charCodeAt(2 * i) | bytes.charCodeAt(2 * i + 1) << 8;
+    metres[i] = floor + value / 65535 * (ceiling - floor);
+    low = Math.min(low, metres[i]);
+    high = Math.max(high, metres[i]);
+  }
+
+  // Two triangles per grid cell (n = 256 gives 65,536 corners, the most that 16-bit indices can number).
+  const indices = new Uint16Array((n - 1) * (n - 1) * 6);
+  for (let j = 0, o = 0; j < n - 1; j++) for (let i = 0; i < n - 1; i++) {
+    const a = j * n + i;
+    indices.set([a, a + n, a + 1, a + 1, a + n, a + n + 1], o);
+    o += 6;
+  }
+  gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, gl.createBuffer());
+  gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, indices, gl.STATIC_DRAW);
+
+  // The terrain is 2 units wide and centred on the origin. "factor" stretches the heights.
+  const surface = new Float32Array(n * n * 5), walls = new Float32Array(4 * n * 2 * 5);
+  const surfaceBuffer = gl.createBuffer(), wallBuffer = gl.createBuffer();
+  const at = (i, j) => metres[Math.min(n - 1, Math.max(0, j)) * n + Math.min(n - 1, Math.max(0, i))];
+  function build(factor) {
+    const scale = 2 * factor / extent, middle = (low + high) / 2, range = Math.max(high - low, 1e-6);
+    for (let j = 0, o = 0; j < n; j++) for (let i = 0; i < n; i++, o += 5) {
+      const dx = (at(i + 1, j) - at(i - 1, j)) * factor / (2 * cell), dy = (at(i, j + 1) - at(i, j - 1)) * factor / (2 * cell);
+      surface[o] = 2 * i / (n - 1) - 1;
+      surface[o + 1] = (metres[j * n + i] - middle) * scale;
+      surface[o + 2] = 2 * j / (n - 1) - 1;
+      surface[o + 3] = 0.45 + 0.55 * Math.max(0, (0.8 - 0.5 * dx + 0.34 * dy) / Math.hypot(1, dx, dy));
+      surface[o + 4] = (metres[j * n + i] - low) / range;
+    }
+    // Side walls down to a flat base, so that the terrain reads as a solid block.
+    const base = (low - middle) * scale - 0.06;
+    const sides = [[i => i, 0.62], [i => (n - 1) * n + i, 0.5], [i => i * n, 0.7], [i => i * n + n - 1, 0.56]];
+    let o = 0;
+    for (const [edge, shade] of sides) for (let i = 0; i < n; i++) {
+      const v = edge(i) * 5;
+      for (const y of [surface[v + 1], base]) {
+        walls.set([surface[v], y, surface[v + 2], shade, -1], o);
+        o += 5;
+      }
+    }
+    gl.bindBuffer(gl.ARRAY_BUFFER, surfaceBuffer);
+    gl.bufferData(gl.ARRAY_BUFFER, surface, gl.DYNAMIC_DRAW);
+    gl.bindBuffer(gl.ARRAY_BUFFER, wallBuffer);
+    gl.bufferData(gl.ARRAY_BUFFER, walls, gl.DYNAMIC_DRAW);
+  }
+
+  let yaw = HOME.yaw, pitch = HOME.pitch, zoom = 1, reported = false;
+  function draw() {
+    const ratio = Math.min(devicePixelRatio || 1, 2);
+    const w = Math.round(canvas.clientWidth * ratio), h = Math.round(canvas.clientHeight * ratio);
+    if (!w || !h) return;
+    if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
+    gl.viewport(0, 0, w, h);
+    gl.enable(gl.DEPTH_TEST);
+    gl.clearColor(0, 0, 0, 0);
+    gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+    const distance = 5 / zoom / Math.min(1, w / h);
+    const eye = [distance * Math.cos(pitch) * Math.sin(yaw), distance * Math.sin(pitch), distance * Math.cos(pitch) * Math.cos(yaw)];
+    gl.uniformMatrix4fv(view, false, multiply(perspective(0.6, w / h, 0.1, 100), lookAtCentre(eye)));
+    use(surfaceBuffer);
+    gl.drawElements(gl.TRIANGLES, indices.length, gl.UNSIGNED_SHORT, 0);
+    use(wallBuffer);
+    for (let side = 0; side < 4; side++) gl.drawArrays(gl.TRIANGLE_STRIP, side * 2 * n, 2 * n);
+    if (!reported) {
+      reported = true;
+      gl.finish();
+      requestAnimationFrame(() => requestAnimationFrame(report));
+    }
+  }
+
+  // Rendering latency (IR objective 4): the time from opening this page to the first frame on screen.
+  function report() {
+    const ms = performance.now() - started;
+    timeLabel.textContent = "Drawn in " + Math.round(ms) + " ms";
+    if (location.pathname.startsWith("/files/"))   // shown inside the app (not opened as a file): save the time
+      fetch(location.pathname.replace("preview.html", "render-time"), {method: "POST",
+        headers: {"Content-Type": "application/json"}, body: JSON.stringify({render_ms: ms})}).catch(() => {});
+  }
+
+  // Drag to turn and tilt, scroll to zoom.
+  function move(turn, tilt, magnify) {
+    yaw += turn;
+    pitch = Math.max(0.08, Math.min(1.45, pitch + tilt));
+    zoom = Math.max(0.4, Math.min(5, zoom * magnify));
+    draw();
+  }
+  let last = null;
+  canvas.onpointerdown = e => { last = [e.clientX, e.clientY]; canvas.setPointerCapture(e.pointerId); };
+  canvas.onpointermove = e => {
+    if (!last) return;
+    move((last[0] - e.clientX) * 0.01, (e.clientY - last[1]) * 0.01, 1);
+    last = [e.clientX, e.clientY];
+  };
+  canvas.onpointerup = () => { last = null; };
+  canvas.addEventListener("wheel", e => { e.preventDefault(); move(0, 0, Math.exp(-e.deltaY * 0.001)); }, {passive: false});
+  reset.onclick = () => { yaw = HOME.yaw; pitch = HOME.pitch; zoom = 1; draw(); };
+
+  // Gentle terrain is almost invisible at true scale, so "Auto" stretches the heights until the height range is
+  // at least a tenth of the width.
+  const auto = [1, 2, 5, 10, 20].find(factor => (high - low) * factor >= 0.1 * extent) || 20;
+  choice.options[0].textContent = `Auto (×${auto})`;
+  choice.onchange = () => {
+    build(choice.value === "auto" ? auto : Number(choice.value));
+    draw();
+  };
+  hint.textContent =
+    `${(extent / 1000).toFixed(2)} km across, ${Math.round(low)} m to ${Math.round(high)} m · drag to rotate · scroll to zoom`;
+  new ResizeObserver(draw).observe(canvas);
+  choice.onchange();
+}
+
+try {
+  main();
+} catch (error) {
+  hint.textContent = error.message;
+  timeLabel.textContent = "";
+}
+</script>
+</body>
+</html>
